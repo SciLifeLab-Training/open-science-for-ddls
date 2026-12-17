@@ -7,10 +7,13 @@ practicalities:
 
   venue:
     name: "Djurönäset, at the annual DDLS Research School retreat"
-    address: ""
+    address: |
+       Seregårdsvägen 01
+       139 73 Djurhamn
+       Sweden
     room: ""
     instructions: ""
-    map_url: ""
+    map_url: "https://www.openstreetmap.org/?mlat=59.299524&mlon=18.672209#map=17/59.299524/18.672209"
 
   additional:
     - title: "About the retreat"

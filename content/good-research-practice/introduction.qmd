@@ -7,7 +7,7 @@ order: 2
   
 As a researcher, you are responsible for conducting your work with integrity, ensuring that your methods and findings are ethical, reliable, and credible. Good Research Practice (GRP) is defined as **“the collective ethical criteria on how good research should be conducted”** [(VR, 2024)](https://www.vr.se/uppdrag/etik/god-forskningssed---ny-utgava.html), and includes a set of ethical standards and guidelines that shape research practices across various disciplines. It provides the ethical and professional foundation for research across all disciplines, thereby ensuring the credibility and reliability of your research findings, safeguarding public trust in science, upholding the well-being of research subjects, and respecting the broader societal impact of discoveries you make. Simply put, producing high-quality research is impossible without a strong commitment to GRP [(VR, 2024)](https://www.vr.se/uppdrag/etik/god-forskningssed---ny-utgava.html).
 
-### **Your legal and ethical responsibilities**
+## **Your legal and ethical responsibilities**
 
 In Sweden, following GRP is not just an ethical obligation—it is a legal requirement. As a researcher, you **must** comply with national legislation, including:  
   
@@ -28,7 +28,7 @@ Beyond these formal guidelines, your institution may have its own code of conduc
 <img src="../../img/GRPQ1.png" alt="Q1" height="70">   
   
 
-### **What GRP Means for You in Practice**
+## **What GRP Means for You in Practice**
 Upholding GRP is not just about avoiding misconduct—it is about actively engaging with ethical principles in every aspect of your research. This means:
 
 - Being aware of and following all relevant regulations that apply to your field.
@@ -36,7 +36,7 @@ Upholding GRP is not just about avoiding misconduct—it is about actively engag
 - Exercising sound professional judgment and resisting undue influence.
 - Continuously updating your knowledge to keep pace with evolving ethical and legal standards.  
 
-### **The Role of Your Institution**
+## **The Role of Your Institution**
 You are not solely responsible for maintaining GRP standards in your research project. Research-performing organizations play a crucial role in fostering an ethical research environment by ([SUHF, 2023](https://suhf.se/app/uploads/2023/09/REK-2020-3-REV-Vagledning-for-larosatens-arbete-med-att-forebygga-hantera-och-folja-upp-misstankar-om-avvikelser-fran-god-forskningssed-REVIDERAD-2023.pdf)): 
 
 -	Providing training and mentorship to help you navigate GRP principles.
@@ -48,7 +48,7 @@ At the same time, Swedish law ([Law 1992:1434. The higher education act ('Högsk
    
 <img src="../../img/GRPQ2.png" alt="Q1" height="70">    
 
-### **What you need to succeed**  
+## **What you need to succeed**  
   
 To be a responsible researcher, you must develop key competencies, including:
   
@@ -58,7 +58,7 @@ To be a responsible researcher, you must develop key competencies, including:
 - The ability to resist pressures that could compromise integrity.
 - The skills to navigate ethical dilemmas with confidence. 
 
-### **What's next?**  
+## **What's next?**  
   
 The following chapters will guide you through how to apply GRP throughout an academic project—from securing funding to conducting experiments, collaborating nationally and internationally, publishing, and reviewing. Chapter 6 will cover research misconduct, including what happens if an accusation is made, and final Chapter 7 delves in to how GRP relates to Open Science principles.   
 

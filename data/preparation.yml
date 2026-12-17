@@ -2,7 +2,7 @@ preparation:
 
   intro: >
     Complete these self-study modules before the in-person workshop on
-    20 March 2025. They are available from 17 February.
+    20 March 2025. 
 
   sections:
 
@@ -11,14 +11,11 @@ preparation:
         - type: checklist
           title: "Before the workshop"
           items:
-            - "Work through chapters 1–8 of the self-study module on Good Research Practice (about 1 hour of reading)"
-            - "Answer the reflection questions on Good Research Practice in the Google form (about 1 hour)"
-            - "Complete the pre-course assignment for module 1: pick an area of the National Guidelines for Open Science and read the relevant pages (about 15 minutes)"
-            - "Complete the pre-course assignment for module 3 (about 2 hours)"
-            - "Bring a laptop to the workshop"
+            - "Work through chapters 1–8 of the [self-study module on Good Research Practice](content/good-research-practice/introduction.qmd) (about 1 hour of reading)"
+            - "Answer the reflection questions on Good Research Practice in the [Google form](https://forms.gle/yt1JWgwG3HuRU6KM7) (about 1 hour)"
+            - "Complete the [pre-course assignment for module 1](content/pre-course/pre-course-assignments.qmd): pick an area of the National Guidelines for Open Science and read the relevant pages (about 15 minutes)"
+            - "Complete the [pre-course assignment for module 3](content/pre-course/pre-course-assignments.qmd) (about 2 hours)"
 
         - type: text
           content: |
-            You find both self-study modules under Content: "Good Research Practice" and "Pre-course".
-
-            After the workshop, complete the self-study module on citizen science & science communication, and its writing assignment, by 15 April 2025.
+            After the workshop, complete the [self-study module on citizen science & science communication](content/citizen-science/introduction.qmd), and its writing assignment, by 15 April 2025.

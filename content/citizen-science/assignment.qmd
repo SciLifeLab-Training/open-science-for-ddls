@@ -3,16 +3,18 @@ title: "3. Assignment: write a popular scientific summary"
 order: 4
 ---
 
-<span style="color: #A7C947;">**Assignment time: 1h 15 min** </span>  
+<span style="color: #A7C947;">**Assignment time: 1h 15 min** </span> 
+
+<br>
   
-### **Objective**
+## **Objective**
 In this assignment, you will explore a Swedish citizen science project and practice translating complex research into an engaging and accessible format. This will help you develop essential science communication skills while deepening your understanding of citizen science in Sweden.
 
-### **Step 1: Choose a Citizen Science Project**
+## **Step 1: Choose a Citizen Science Project**
 Find a Swedish citizen science project that interests you and that you would like to learn more about. The project can be either ongoing or already completed.   
 Examples of projects can be found on [medborgarforskning.se](https://medborgarforskning.se) under the heading 'Medborgarforskningsprojekt'. You're also welcome to choose a project that's not on this list! 
 
-### **Step 2: Analyze the Project**
+## **Step 2: Analyze the Project**
 Once you have chosen a project, analyze it using the following guiding questions:  
   
 - What is the project’s goal? – What scientific question or problem does it aim to address?
@@ -22,7 +24,7 @@ Once you have chosen a project, analyze it using the following guiding questions
   
 Please submit your analysis in this [Google form](https://docs.google.com/forms/d/e/1FAIpQLSe8VjKIiY5RYVvrpsW35rUDkC_efk1tR8wiE5FgrmaZjmUhkQ/viewform?usp=dialog). 
 
-### **Step 3: Write a Popular Science Article**  
+## **Step 3: Write a Popular Science Article**  
 Using your analysis, write a ~500-word popular science article about the project. Your article should:
 
 - Be engaging and accessible to a non-expert audience

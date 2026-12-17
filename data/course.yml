@@ -31,7 +31,7 @@ course:
     - "Pre-workshop assignments"
     - "An 8-hour in-person workshop with interactive lectures and group assignments"
 
-  location: "Djurönäset (DDLS Research School annual retreat)"
+  location: "Djurönäset"
   language: "English"
 
   target_audience: >
@@ -41,8 +41,7 @@ course:
 
   prerequisites:
     technical:
-      - "Basic computer knowledge"
-      - "Participants need to bring a laptop"
+
 
   learning_outcomes:
     - "Demonstrate an understanding of ethical principles and legal frameworks governing research in Sweden"

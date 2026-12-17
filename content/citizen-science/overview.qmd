@@ -32,9 +32,6 @@ Chapter overview:
 
 ---  
 
-
----  
-
 ### **Module creation** 
 This educational module was created by compiling content from the sources referenced throughout. The compiled material was summarized with the assistance of ChatGPT (OpenAI, 2025), to distill key insights. Following this, the summary was reviewed and rewritten, and subsequently refined by independent reviewers.
 

@@ -5,7 +5,9 @@ order: 6
 
 <span style="color: #A7C947;">**Reading time: 7 min  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> Reflection question #: 8, 9** </span> 
 
-### **Writing** 
+<br>
+
+## **Writing** 
 As a researcher, your scientific publications are a primary way to share your findings with the world. Upholding GRP in publishing ensures that your work is transparent, honest, and responsible—building trust within the research community and beyond.  
 According to [VR (2024)](https://www.vr.se/uppdrag/etik/god-forskningssed---ny-utgava.html), responsible scientific publishing means:   
 
@@ -17,7 +19,7 @@ According to [VR (2024)](https://www.vr.se/uppdrag/etik/god-forskningssed---ny-u
   
 By following these principles, you ensure that your research is credible, reproducible, and impactful.
 
-### **Authorship** 
+## **Authorship** 
 Determining authorship can be one of the most sensitive aspects of publishing. The [Vancouver recommendations](https://www.icmje.org/icmje-recommendations.pdf) provide a clear four-step framework to define who qualifies as a co-author. To be listed, a researcher must:
 
 1. Make a substantial contribution to the conception or design of the work; or the acquisition, analysis, or interpretation of data for the work; AND   
@@ -29,12 +31,12 @@ Determining authorship can be one of the most sensitive aspects of publishing. T
    
 If you use AI tools to generate text or content, you must disclose this and ensure that AI-generated contributions are reliable and ethically integrated into your work.
 
-### **Journal selection** 
+## **Journal selection** 
 When selecting a journal, prioritize those that uphold rigorous peer-review standards. Avoid journals that lack transparency in their review process, charge hidden fees, or compromise on quality.
 
 Ensure your research is accessible to both peers and the public as soon as possible, while respecting legitimate delays—such as those related to patent applications.
 
-### **Peer review** 
+## **Peer review** 
 If you are reviewing manuscripts from peers, you play a critical role in maintaining research quality. Ethical peer review, as outlined by the Committee on Publication Ethics' (COPE) [ethical guidelines](https://web.sciedu.ca/images/COPE/Ethical_Guidelines_For_Peer_Reviewers_2.pdf), requires that you:
 
 - Provide an honest assessment  

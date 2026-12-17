@@ -9,7 +9,10 @@ As a researcher, collaboration is key to innovation—whether you're working wit
 
 The following sections provide practical guidance on how to uphold GRP in collaborative research settings.
 
-### **Collaboration with non-academic actors in society** 
+<br>
+
+
+## **Collaboration with non-academic actors in society** 
 
 Research often extends beyond academia, involving partnerships with government agencies, businesses, NGOs, and other societal actors. These collaborations allow you to:  
   
@@ -29,7 +32,7 @@ By proactively addressing these aspects, you can ensure ethical and impactful co
 <img src="../../img/GRPQ6.png" alt="Q1" height="70">   
        
 
-### **International collaboration**     
+## **International collaboration**     
   
 Exchanging knowledge and/or material across borders enriches research but also introduces ethical, legal, and cultural complexities. To engage in "responsible internationalization" (see [STINT](https://www.stint.se/wp-content/uploads/2022/09/STINT_Ansvarsfull-internation_web.pdf) for more information), you and your institution should:
 

@@ -30,12 +30,6 @@ Chapter overview:
 [7. GRP and Open Science](../good-research-practice/grp-and-open-science.qmd)  
 [8. References](../good-research-practice/references.qmd) 
 
-  
-<span style="color: #A7C947;">**Total reading time: ~ 1h  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> Total reflection question time: ~ 1h ** </span>
-
----  
-
-
 ---  
 
 ### **Module creation** 

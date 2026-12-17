@@ -17,9 +17,12 @@ def render_upcoming(events):
     # Prepare event data for JavaScript
     # ------------------------------------------------------------------
 
+    # Events are listed in time order. An event that starts and ends on
+    # different days (a period, such as self-study) is marked, so the
+    # card can show its dates instead of its times.
     event_data = []
 
-    for event in events:
+    for event in sorted(events, key=lambda event: event["start"]):
 
         start = event["start"]
         end = event["end"]
@@ -38,6 +41,7 @@ def render_upcoming(events):
             "location": event.get("location", ""),
             "people": event.get("people", []),
             "content": content,
+            "period": start.date() != end.date(),
         })
 
     events_json = json.dumps(event_data)
@@ -49,7 +53,7 @@ def render_upcoming(events):
     return f"""
 ::: {{.course-upcoming-section}}
 
-<div class="course-section-label">
+<div class="course-section-label course-upcoming-label">
 
 NEXT UP
 

@@ -23,7 +23,7 @@ given) and is published as its own website.
 - **Dates:** 2025-02-17 – 2025-04-15
 - **Duration:** Self-study (17 Feb – 20 Mar), a one-day workshop (20 Mar) and self-study (20 Mar – 15 Apr)
 - **Mode:** In-person
-- **Location:** Djurönäset (DDLS Research School annual retreat)
+- **Location:** Djurönäset
 - **Target audience:** Researchers in the SciLifeLab Data-Driven Life Science (DDLS) programme, in particular the DDLS Research School.
 - **Expertise level:** Beginner
 - **Language:** English

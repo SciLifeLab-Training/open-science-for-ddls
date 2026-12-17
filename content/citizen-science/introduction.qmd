@@ -6,7 +6,7 @@ order: 2
 <span style="color: #A7C947;">**Reading time: 15 min** </span>  
   
 
-### **Science communication**
+## **Science communication**
 
 Science isn’t just for scientists—it belongs to everyone! As a researcher, your work has the power to **shape society, influence policy, and inspire future generations**. But for that to happen, people need to understand and engage with your research. That’s where science communication comes in.   
   
@@ -55,7 +55,7 @@ Science communication is also recognized by funders as an essential part of rese
   
     
 
-### **Citizen science**   
+## **Citizen science**   
   
 Citizen science can be considered to be the ultimate form of science communication — **it doesn’t just share research with the public, it invites people to actively participate in research**. For you as a researcher, this means a direct connection with society, making your work more open, transparent, and impactful.  
   
