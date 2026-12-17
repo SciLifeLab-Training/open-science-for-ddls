@@ -1,0 +1,78 @@
+events:
+
+  - title: "1. Open Science in Sweden"
+    type: lecture
+    group: "Workshop"
+    start: 2026-03-19T09:30
+    end: 2026-03-19T11:00
+    location: "DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/workshop/session-1.qmd"
+
+  - title: "Coffee break"
+    type: break
+    group: "Workshop"
+    start: 2026-03-19T11:00
+    end: 2026-03-19T11:15
+    location: ""
+    people: []
+    content: ""
+
+  - title: "2. OS in project planning & design"
+    type: workshop
+    group: "Workshop"
+    start: 2026-03-19T11:15
+    end: 2026-03-19T12:30
+    location: "DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/workshop/session-2.qmd"
+
+  - title: "Lunch"
+    type: lunch
+    group: "Workshop"
+    start: 2026-03-19T12:30
+    end: 2026-03-19T13:30
+    location: ""
+    people: []
+    content: ""
+
+  - title: "3. OS in project sharing & publishing"
+    type: workshop
+    group: "Workshop"
+    start: 2026-03-19T13:30
+    end: 2026-03-19T15:00
+    location: "DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/workshop/session-3.qmd"
+
+  - title: "Coffee break"
+    type: break
+    group: "Workshop"
+    start: 2026-03-19T15:00
+    end: 2026-03-19T15:15
+    location: ""
+    people: []
+    content: ""
+
+  - title: "4. OS in researcher evaluation"
+    type: workshop
+    group: "Workshop"
+    start: 2026-03-19T15:15
+    end: 2026-03-19T16:45
+    location: "DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/workshop/session-4.qmd"
+
+  - title: "Wrap-up and post-course assignment"
+    type: feedback
+    group: "Workshop"
+    start: 2026-03-19T16:45
+    end: 2026-03-19T17:00
+    location: "DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/after/assignment-4.qmd"

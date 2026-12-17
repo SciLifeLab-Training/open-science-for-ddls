@@ -1,0 +1,49 @@
+{
+  "title": "Open Science for DDLS researchers",
+  "upload_type": "lesson",
+  "description": "<p>This 1 hp course is designed to teach Data-Driven Life Science (DDLS) research school scientists how to apply Swedish Open Science standards in their daily research. The course covers key stages of the research lifecycle, from planning a research project, to sharing results, to science communication and researcher evaluation. Through interactive lectures, guest speakers, and practical assignments, participants explore Open Science in the Swedish academic framework, transparency practices in project planning, Open Access publishing, researcher evaluation, and citizen science. Self-study assignments before and after the in-person workshop at the DDLS Research School retreat complete the course.</p>\n<p>Training dates: 2026-02-23 – 2026-04-17.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science-for-ddls/2603/\">https://scilifelab-training.github.io/open-science-for-ddls/2603/</a></p>",
+  "creators": [
+    {
+      "name": "Luijten, Ineke",
+      "affiliation": "SciLifeLab Training Hub",
+      "orcid": "0000-0001-5768-275X"
+    },
+    {
+      "name": "Schroeder, Kristen",
+      "affiliation": "SciLifeLab Training Hub",
+      "orcid": "0000-0002-6271-4530"
+    },
+    {
+      "name": "Sendecka, Joanna",
+      "affiliation": "SciLifeLab Data Centre",
+      "orcid": "0009-0002-6665-2856"
+    }
+  ],
+  "keywords": [
+    "Open Science",
+    "Open Access",
+    "Good research practice",
+    "Researcher evaluation",
+    "Citizen science",
+    "Science communication",
+    "Data-driven life science"
+  ],
+  "subjects": [
+    {
+      "term": "Data management",
+      "identifier": "http://edamontology.org/topic_3071",
+      "scheme": "url"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "2603",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://scilifelab-training.github.io/open-science-for-ddls/2603/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    }
+  ]
+}

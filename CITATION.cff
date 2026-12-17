@@ -1,0 +1,37 @@
+# This file is generated automatically from the data files in data/. Do not edit it by hand: edit the data files instead.
+# Validate with: cffconvert --validate
+cff-version: 1.2.0
+message: If you use or reuse these training materials, please cite them as below.
+title: Open Science for DDLS researchers
+abstract: This 1 hp course is designed to teach Data-Driven Life Science (DDLS) research school scientists how to apply Swedish Open Science standards in their daily research. The course covers key stages of the research lifecycle, from planning a research project, to sharing results, to science communication and researcher evaluation. Through interactive lectures, guest speakers, and practical assignments, participants explore Open Science in the Swedish academic framework, transparency practices in project planning, Open Access publishing, researcher evaluation, and citizen science. Self-study assignments before and after the in-person workshop at the DDLS Research School retreat complete the course.
+authors:
+- family-names: Luijten
+  given-names: Ineke
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0001-5768-275X
+- family-names: Schroeder
+  given-names: Kristen
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0002-6271-4530
+- family-names: Sendecka
+  given-names: Joanna
+  affiliation: SciLifeLab Data Centre
+  orcid: https://orcid.org/0009-0002-6665-2856
+contact:
+- family-names: Luijten
+  given-names: Ineke
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0001-5768-275X
+  email: ineke.luijten@scilifelab.se
+keywords:
+- Open Science
+- Open Access
+- Good research practice
+- Researcher evaluation
+- Citizen science
+- Science communication
+- Data-driven life science
+license: CC-BY-4.0
+url: https://scilifelab-training.github.io/open-science-for-ddls/2603/
+repository-code: https://github.com/SciLifeLab-Training/open-science-for-ddls
+version: '2603'

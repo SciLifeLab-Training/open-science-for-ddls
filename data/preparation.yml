@@ -1,0 +1,22 @@
+preparation:
+
+  intro: >
+    Complete these assignments before the in-person workshop on 19 March 2026.
+    They are available from 23 February.
+
+  sections:
+
+    - title: ""
+      blocks:
+        - type: checklist
+          title: "Before the workshop"
+          items:
+            - "Assignment 1: Open Science in the Swedish academic framework"
+            - "Assignment 2: OS in Sweden: what, why, how and who? (group assignment: prepare your slides before the session)"
+            - "Assignment 3: Types of Open Access publishing"
+
+        - type: text
+          content: |
+            You find the assignments under Content, "Before the workshop".
+
+            After the workshop, complete Assignment 4 on citizen science and science communication by 17 April 2026.
