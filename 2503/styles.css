@@ -492,9 +492,11 @@ body {
 /* Control the welcome graphic to the right of the welcome text. */
 .course-welcome-graphic {
     display: block;
-    height: 260px;
+    height: 340px;
     width: auto;
     max-width: none;
+    margin-left: auto;
+
 }
 
 /* Control the welcome graphic overflow on smaller screens. */

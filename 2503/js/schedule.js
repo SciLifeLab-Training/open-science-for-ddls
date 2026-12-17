@@ -111,6 +111,10 @@ document.addEventListener("DOMContentLoaded", function () {
         ".course-upcoming-countdown"
     );
 
+    const label = document.querySelector(
+        ".course-upcoming-label"
+    );
+
 
     // ------------------------------------------------------------------
     // Month abbreviations
@@ -124,25 +128,101 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // ------------------------------------------------------------------
-    // Find the next relevant event
+    // Find the event to show
     //
-    // An event remains the upcoming event until its END time.
-    // This means that while an event is currently happening, it
-    // remains displayed.
+    // An event that starts and ends on different days is a period,
+    // such as self-study. The card shows, in this order:
+    //
+    // 1. a session that is happening now;
+    // 2. a period that is happening now, unless a session takes place
+    //    later today (on the day of a session, the session is shown);
+    // 3. the next event that has not started yet, session or period.
+    //
+    // An event stays on the card until its END time.
     // ------------------------------------------------------------------
+
+    function isHappening(event, now) {
+
+        return new Date(event.start) <= now && now < new Date(event.end);
+
+    }
+
+    function sameDay(a, b) {
+
+        return a.getFullYear() === b.getFullYear()
+            && a.getMonth() === b.getMonth()
+            && a.getDate() === b.getDate();
+
+    }
 
     function getUpcomingEvent() {
 
         const now = new Date();
 
-        return events.find(function (event) {
-
-            const end = new Date(event.end);
-
-            return end > now;
-
+        const remaining = events.filter(function (event) {
+            return new Date(event.end) > now;
         });
 
+        const sessions = remaining.filter(function (event) {
+            return !event.period;
+        });
+
+        const currentSession = sessions.find(function (event) {
+            return isHappening(event, now);
+        });
+
+        if (currentSession) {
+            return currentSession;
+        }
+
+        const sessionToday = sessions.find(function (event) {
+            return sameDay(new Date(event.start), now);
+        });
+
+        const currentPeriod = remaining.find(function (event) {
+            return event.period && isHappening(event, now);
+        });
+
+        if (currentPeriod && !sessionToday) {
+            return currentPeriod;
+        }
+
+        return remaining.find(function (event) {
+            return new Date(event.start) > now;
+        }) || currentPeriod;
+
+    }
+
+
+    // ------------------------------------------------------------------
+    // Format a duration, e.g. "12d 3h", "2h 15m" or "40m"
+    // ------------------------------------------------------------------
+
+    function formatDuration(milliseconds) {
+
+        const totalMinutes = Math.ceil(
+            milliseconds / 60000
+        );
+
+        const days = Math.floor(
+            totalMinutes / (60 * 24)
+        );
+
+        const hours = Math.floor(
+            (totalMinutes % (60 * 24)) / 60
+        );
+
+        const minutes = totalMinutes % 60;
+
+        if (days > 0) {
+            return hours > 0 ? `${days}d ${hours}h` : `${days}d`;
+        }
+
+        if (hours > 0) {
+            return minutes > 0 ? `${hours}h ${minutes}m` : `${hours}h`;
+        }
+
+        return `${minutes}m`;
     }
 
 
@@ -158,72 +238,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
         // Event is currently happening.
         if (now >= start && now < end) {
-
-            const remaining = end - now;
-
-            const totalMinutes = Math.ceil(
-                remaining / 60000
-            );
-
-            const hours = Math.floor(
-                totalMinutes / 60
-            );
-
-            const minutes = totalMinutes % 60;
-
-            if (hours > 0 && minutes > 0) {
-                return `Ends in ${hours}h ${minutes}m`;
-            }
-
-            if (hours > 0) {
-                return `Ends in ${hours}h`;
-            }
-
-            return `Ends in ${minutes}m`;
+            return `Ends in ${formatDuration(end - now)}`;
         }
-
 
         // Event has not started yet.
-        const remaining = start - now;
-
-        const totalMinutes = Math.ceil(
-            remaining / 60000
-        );
-
-        const days = Math.floor(
-            totalMinutes / (60 * 24)
-        );
-
-        const hours = Math.floor(
-            (totalMinutes % (60 * 24)) / 60
-        );
-
-        const minutes = totalMinutes % 60;
-
-
-        if (days > 0) {
-
-            if (hours > 0) {
-                return `Starts in ${days}d ${hours}h`;
-            }
-
-            return `Starts in ${days}d`;
+        if (start - now < 60000) {
+            return "Starting now";
         }
 
-        if (hours > 0) {
-
-            if (minutes > 0) {
-                return `Starts in ${hours}h ${minutes}m`;
-            }
-
-            return `Starts in ${hours}h`;
-        }
-
-        if (minutes > 0) {
-            return `Starts in ${minutes}m`;
-        }
-
-        return "Starting now";
+        return `Starts in ${formatDuration(start - now)}`;
     }
 
 
@@ -270,10 +293,34 @@ document.addEventListener("DOMContentLoaded", function () {
         month.textContent = monthName;
 
 
-        // Time
+        // Label: "Happening now" while the event is on.
 
-        time.textContent =
-            `${startTime}–${endTime}`;
+        if (label) {
+            label.textContent = isHappening(event, new Date())
+                ? "HAPPENING NOW"
+                : "NEXT UP";
+        }
+
+
+        // Time, or dates for a period
+
+        if (event.period) {
+
+            const shortDate = function (date) {
+                const name = MONTHS[date.getMonth()];
+                return name.charAt(0) + name.slice(1).toLowerCase()
+                    + " " + date.getDate();
+            };
+
+            time.textContent =
+                `${shortDate(start)} – ${shortDate(end)}`;
+
+        } else {
+
+            time.textContent =
+                `${startTime}–${endTime}`;
+
+        }
 
 
         // Event type
