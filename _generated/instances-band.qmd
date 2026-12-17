@@ -3,6 +3,7 @@ All training instances
 :::
 
 ::: {.instance-grid .instance-grid--band}
-- [March 2026](<./2603/>){.instance-pill .instance-pill--current}
+- [March 2027](<./2703/>){.instance-pill .instance-pill--current}
+- [March 2026](<./2603/>){.instance-pill}
 - [March 2025](<./2503/>){.instance-pill}
 :::
