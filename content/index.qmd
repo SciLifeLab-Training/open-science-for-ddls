@@ -2,23 +2,12 @@
 title: "Course content"
 ---
 
-The course has three parts: self-study assignments before the workshop, an
-in-person workshop at the DDLS Research School retreat, and a self-study
-assignment after the workshop.
+The course materials for 2027 will be published here closer to the course.
 
-**Before the workshop (23 February – 18 March 2026)**
+The course has three parts: self-study assignments before the workshop
+(18 February – 17 March 2027), an in-person workshop at the DDLS Research
+School annual meeting at Ystad Saltsjöbad (18 March 2027), and self-study
+assignments after the workshop (19 March – 18 April 2027).
 
-- [**Assignment 1:**](before/assignment-1.qmd) Open Science in the Swedish academic framework
-- [**Assignment 2:**](before/assignment-2.qmd) OS in Sweden: what, why, how and who?
-- [**Assignment 3:**](before/assignment-3.qmd) Types of Open Access publishing
-
-**In-person workshop (19 March 2026)**
-
-- [**1. Open Science in Sweden**](workshop/session-1.qmd)
-- [**2. OS in project planning & design**](workshop/session-2.qmd)
-- [**3. OS in project sharing & publishing**](workshop/session-3.qmd)
-- [**4. OS in researcher evaluation**](workshop/session-4.qmd)
-
-**After the workshop (20 March – 17 April 2026)**
-
-- [**Assignment 4:**](after/assignment-4.qmd) Citizen science and science communication
+To see what the course covers, look at the
+[materials of the 2026 course](https://scilifelab-training.github.io/open-science-for-ddls/2603/content/).

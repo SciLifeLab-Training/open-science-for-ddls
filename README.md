@@ -5,7 +5,7 @@
 
 *Practical Open Science for data-driven life science, from project plan to publication and beyond.*
 
-Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2026, the course combines four self-study assignments with an interactive, in-person workshop at the DDLS Research School retreat on 19 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
+Sweden is moving towards Open Science, with national guidelines that will shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -19,15 +19,15 @@ given) and is published as its own website.
 <!-- generated:course-information -->
 ## Training information
 
-- **Website:** <https://scilifelab-training.github.io/open-science-for-ddls/2603/>
-- **Dates:** 2026-02-23 – 2026-04-17
-- **Duration:** Self-study (23 Feb – 18 Mar), a one-day workshop (19 Mar) and self-study (20 Mar – 17 Apr)
+- **Website:** <https://scilifelab-training.github.io/open-science-for-ddls/2703/>
+- **Dates:** 2027-02-18 – 2027-04-18
+- **Duration:** Self-study (18 Feb – 17 Mar), a one-day workshop (18 Mar) and self-study (19 Mar – 18 Apr)
 - **Mode:** In-person
-- **Location:** Skogshem & Wijk
-- **Target audience:** PhD students and postdocs in the SciLifeLab Data-Driven Life Science (DDLS) Research School. No prior experience of Open Science is needed.
+- **Location:** Ystad Saltsjöbad
+- **Target audience:** First-year PhD students in the SciLifeLab Data-Driven Life Science (DDLS) Research School. No prior experience of Open Science is needed.
 - **Expertise level:** Beginner
 - **Language:** English
-- **Version:** 2603
+- **Version:** 2703
 <!-- /generated:course-information -->
 
 <!-- generated:learning-outcomes -->
@@ -74,7 +74,7 @@ format and assessment of this instance.
 |------|------|--------|-------|-------------|
 | Ineke Luijten | Training lead | Yes | [0000-0001-5768-275X](https://orcid.org/0000-0001-5768-275X) | SciLifeLab Training Hub |
 | Joanna Sendecka | Instructor | Yes | [0009-0002-6665-2856](https://orcid.org/0009-0002-6665-2856) | SciLifeLab Data Centre |
-| Kristen Schroeder | Instructor | Yes | [0000-0002-6271-4530](https://orcid.org/0000-0002-6271-4530) | SciLifeLab Training Hub |
+| Jill Jaworski | Instructor | Yes |  | SciLifeLab Training Hub |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
@@ -95,7 +95,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Luijten, I.; Sendecka, J.; Schroeder, K. Open Science for DDLS researchers. Version 2603. https://scilifelab-training.github.io/open-science-for-ddls/2603/
+> Luijten, I.; Sendecka, J.; Jaworski, J. Open Science for DDLS researchers. Version 2703. https://scilifelab-training.github.io/open-science-for-ddls/2703/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

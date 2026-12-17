@@ -1,41 +1,43 @@
 course:
 
-  # Training information for the March 2026 instance (DDLS Research School retreat).
-  # See the template's README for what each field does.
+  # Training information for the March 2027 instance (DDLS Research School
+  # annual meeting, Ystad Saltsjöbad). See the template's README for what
+  # each field does.
 
   title: "Open Science for DDLS researchers"
   subtitle: "Practical Open Science for data-driven life science, from project plan to publication and beyond."
   description: >
-    Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed.  This 1 hp course
+    Sweden is moving towards Open Science, with national guidelines that
+    will shape how research is planned, shared and assessed. This 1 hp course
     for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows
     what that means for your own research. Following the research lifecycle,
     you explore transparent project planning and preregistration, Open Access
     publishing, how researcher evaluation is changing, and how to engage the
-    public through citizen science and science communication. In 2026, the
-    course combines four self-study assignments with an interactive, in-person
-    workshop at the DDLS Research School retreat on 19 March, with practical
-    exercises, group work and discussion. You leave ready to put Open Science
-    into practice in your own projects.
+    public through citizen science and science communication. In 2027, the
+    course combines self-study assignments with an interactive, in-person
+    workshop at the DDLS Research School annual meeting on 18 March, with
+    practical exercises, group work and discussion. You leave ready to put
+    Open Science into practice in your own projects.
 
   credits:
     value: 1
     unit: "hp"
     note: "Suggested number of credits. Formal approval of credits is decided by the participant's home university."
 
-  start_date: "2026-02-23"
-  end_date: "2026-04-17"
+  start_date: "2027-02-18"
+  end_date: "2027-04-18"
 
-  duration: "Self-study (23 Feb – 18 Mar), a one-day workshop (19 Mar) and self-study (20 Mar – 17 Apr)"
+  duration: "Self-study (18 Feb – 17 Mar), a one-day workshop (18 Mar) and self-study (19 Mar – 18 Apr)"
   mode: "In-person"
   instruction:
     - "Self-study assignments before and after the workshop"
     - "An in-person workshop with presentations, group work and discussion"
 
-  location: "Skogshem & Wijk"
+  location: "Ystad Saltsjöbad"
   language: "English"
 
   target_audience: >
-    PhD students and postdocs in the SciLifeLab Data-Driven Life Science
+    First-year PhD students in the SciLifeLab Data-Driven Life Science
     (DDLS) Research School. No prior experience of Open Science is needed.
   expertise_level: "Beginner"
 
@@ -44,8 +46,6 @@ course:
       - "The principles of scientific research and methodology"
       - "How research outputs are usually shared, for example in journals and at conferences"
       - "How the Swedish research system is organised, including universities and funding bodies"
-    technical:
-      - "Basic computer knowledge"
 
   learning_outcomes:
     - "Explain what Open Science is, and how it is being implemented in Swedish academia through national guidelines and policies"
@@ -66,7 +66,7 @@ course:
 
   examination:
     description: >
-      Completion of all four assignments and attendance at the in-person workshop.
+      Completion of all assignments and attendance at the in-person workshop.
 
   organizers:
     - "SciLifeLab Training Hub"

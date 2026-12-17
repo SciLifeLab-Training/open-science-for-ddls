@@ -3,7 +3,7 @@
 cff-version: 1.2.0
 message: If you use or reuse these training materials, please cite them as below.
 title: Open Science for DDLS researchers
-abstract: Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2026, the course combines four self-study assignments with an interactive, in-person workshop at the DDLS Research School retreat on 19 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
+abstract: Sweden is moving towards Open Science, with national guidelines that will shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
 authors:
 - family-names: Luijten
   given-names: Ineke
@@ -13,10 +13,9 @@ authors:
   given-names: Joanna
   affiliation: SciLifeLab Data Centre
   orcid: https://orcid.org/0009-0002-6665-2856
-- family-names: Schroeder
-  given-names: Kristen
+- family-names: Jaworski
+  given-names: Jill
   affiliation: SciLifeLab Training Hub
-  orcid: https://orcid.org/0000-0002-6271-4530
 contact:
 - family-names: Luijten
   given-names: Ineke
@@ -33,6 +32,6 @@ keywords:
 - Science communication
 - Data-driven life science
 license: CC-BY-4.0
-url: https://scilifelab-training.github.io/open-science-for-ddls/2603/
+url: https://scilifelab-training.github.io/open-science-for-ddls/2703/
 repository-code: https://github.com/SciLifeLab-Training/open-science-for-ddls
-version: '2603'
+version: '2703'

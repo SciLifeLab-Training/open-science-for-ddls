@@ -1,26 +1,25 @@
 practicalities:
 
   intro: >
-    The in-person workshop is part of the annual DDLS Research School retreat.
-    Practical details about travel, accommodation and food are shared by the
-    retreat organisers.
+    The in-person workshop is part of the DDLS Research School annual meeting
+    at Ystad Saltsjöbad, 16–19 March 2027. Practical details about travel,
+    accommodation and food are shared by the meeting organisers.
 
   venue:
-    name: "Skogshem & Wijk, at the annual DDLS Research School retreat"
+    name: "Ystad Saltsjöbad"
     address: |
-      Hustegavägen 01
-      181 24 Lidingö
+      Saltsjöbadsvägen 15
+      Ystad
       Sweden
     room: ""
     instructions: ""
-    map_url: "https://www.openstreetmap.org/?mlat=59.36714&mlon=18.22442#map=16/59.36714/18.22442"
+    map_url: ""
 
   additional:
-
-    - title: "About the retreat"
+    - title: "About the annual meeting"
       content: >
-        [Click here](https://www.scilifelab.se/event/ddls-research-school-annual-meeting-2/) for more information about the DDLS Research School annual meeting.
-
+        The meeting is by invitation only. Registration, the programme and bus
+        transfers: https://www.scilifelab.se/event/ddls-research-school-annual-meeting-2027/
 
     - title: "What to bring"
       content: >

@@ -1,7 +1,7 @@
 team:
 
   intro: >
-    The course is developed and taught by the SciLifeLab Training Hub, with contributions from the SciLifeLab Data Centre.
+    The course is developed and taught by the SciLifeLab Training Hub and the SciLifeLab Data Centre.
 
   members:
 
@@ -13,7 +13,7 @@ team:
       affiliation: "SciLifeLab Training Hub"
       email: "ineke.luijten@scilifelab.se"
       course_contact: true
-      bio: "Ineke develops and delivers cross-disciplinary training modules on Open Science and FAIR principles. She is a member of the Open Science community and a strong advocate for Open Science and FAIR."
+      bio: ""
       orcid: "https://orcid.org/0000-0001-5768-275X"
       linkedin: "https://www.linkedin.com/in/inekeluijten/"
       github: "https://github.com/InekeL"
@@ -29,7 +29,7 @@ team:
       affiliation: "SciLifeLab Data Centre"
       email: ""
       course_contact: false
-      bio: "Joanna is a former researcher who now works across research communities, promoting and providing expertise in Research Data Management and Open Science practices. She is also an active member of the CoARA working group at Uppsala University."
+      bio: ""
       orcid: "https://orcid.org/0009-0002-6665-2856"
       linkedin: "https://www.linkedin.com/in/joanna-sendecka-0a19ab8b/"
       github: ""
@@ -37,20 +37,19 @@ team:
       image: "img/photos/JoannaSendecka.jpeg"
       citation_author: true
 
-    - given_names: "Kristen"
-      family_names: "Schroeder"
+    - given_names: "Jill"
+      family_names: "Jaworski"
+      # TODO: add Jill's email, bio, ORCID, LinkedIn and photo.
       roles:
         - Instructor
       job_title: "Scientific Training Officer"
       affiliation: "SciLifeLab Training Hub"
       email: ""
       course_contact: false
-      bio: "A career microbiologist and science communication explorer, Kristen connects people with skills, experiences, and stories about research. Because science should be open to everyone who has an interest in it!"
-      orcid: "https://orcid.org/0000-0002-6271-4530"
-      linkedin: "https://www.linkedin.com/in/kristen-schroeder-7b418470/"
-      github: "https://github.com/kristen-schroeder"
+      bio: ""
+      orcid: ""
+      linkedin: ""
+      github: ""
       website: ""
-      image: "img/photos/KristenSchroeder.jpeg"
+      image: ""
       citation_author: true
-
-
