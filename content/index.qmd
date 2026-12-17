@@ -8,6 +8,3 @@ The course has three parts: self-study assignments before the workshop
 (18 February – 17 March 2027), an in-person workshop at the DDLS Research
 School annual meeting at Ystad Saltsjöbad (18 March 2027), and self-study
 assignments after the workshop (19 March – 18 April 2027).
-
-To see what the course covers, look at the
-[materials of the 2026 course](https://scilifelab-training.github.io/open-science-for-ddls/2603/content/).

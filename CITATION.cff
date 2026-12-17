@@ -3,7 +3,7 @@
 cff-version: 1.2.0
 message: If you use or reuse these training materials, please cite them as below.
 title: Open Science for DDLS researchers
-abstract: Sweden is moving towards Open Science, with national guidelines that will shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
+abstract: Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
 authors:
 - family-names: Luijten
   given-names: Ineke
@@ -16,6 +16,7 @@ authors:
 - family-names: Jaworski
   given-names: Jill
   affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0009-0006-2607-5256
 contact:
 - family-names: Luijten
   given-names: Ineke

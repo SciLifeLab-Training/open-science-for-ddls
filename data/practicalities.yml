@@ -9,11 +9,12 @@ practicalities:
     name: "Ystad Saltsjöbad"
     address: |
       Saltsjöbadsvägen 15
-      Ystad
+      271 60 Ystad
       Sweden
     room: ""
     instructions: ""
-    map_url: ""
+    map_url: "https://www.openstreetmap.org/?mlat=55.425323&mlon=13.849365#map=19/55.425323/13.849365"
+
 
   additional:
     - title: "About the annual meeting"

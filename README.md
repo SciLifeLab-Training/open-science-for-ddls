@@ -5,7 +5,7 @@
 
 *Practical Open Science for data-driven life science, from project plan to publication and beyond.*
 
-Sweden is moving towards Open Science, with national guidelines that will shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
+Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -74,7 +74,7 @@ format and assessment of this instance.
 |------|------|--------|-------|-------------|
 | Ineke Luijten | Training lead | Yes | [0000-0001-5768-275X](https://orcid.org/0000-0001-5768-275X) | SciLifeLab Training Hub |
 | Joanna Sendecka | Instructor | Yes | [0009-0002-6665-2856](https://orcid.org/0009-0002-6665-2856) | SciLifeLab Data Centre |
-| Jill Jaworski | Instructor | Yes |  | SciLifeLab Training Hub |
+| Jill Jaworski | Instructor | Yes | [0009-0006-2607-5256](https://orcid.org/0009-0006-2607-5256) | SciLifeLab Training Hub |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->

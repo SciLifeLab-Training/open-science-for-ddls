@@ -1,7 +1,7 @@
 {
   "title": "Open Science for DDLS researchers",
   "upload_type": "lesson",
-  "description": "<p>Sweden is moving towards Open Science, with national guidelines that will shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.</p>\n<p>Training dates: 2027-02-18 – 2027-04-18.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science-for-ddls/2703/\">https://scilifelab-training.github.io/open-science-for-ddls/2703/</a></p>",
+  "description": "<p>Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2027, the course combines self-study assignments with an interactive, in-person workshop at the DDLS Research School annual meeting on 18 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.</p>\n<p>Training dates: 2027-02-18 – 2027-04-18.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science-for-ddls/2703/\">https://scilifelab-training.github.io/open-science-for-ddls/2703/</a></p>",
   "creators": [
     {
       "name": "Luijten, Ineke",
@@ -15,7 +15,8 @@
     },
     {
       "name": "Jaworski, Jill",
-      "affiliation": "SciLifeLab Training Hub"
+      "affiliation": "SciLifeLab Training Hub",
+      "orcid": "0009-0006-2607-5256"
     }
   ],
   "keywords": [

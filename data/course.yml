@@ -7,8 +7,7 @@ course:
   title: "Open Science for DDLS researchers"
   subtitle: "Practical Open Science for data-driven life science, from project plan to publication and beyond."
   description: >
-    Sweden is moving towards Open Science, with national guidelines that
-    will shape how research is planned, shared and assessed. This 1 hp course
+    Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course
     for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows
     what that means for your own research. Following the research lifecycle,
     you explore transparent project planning and preregistration, Open Access
@@ -46,6 +45,9 @@ course:
       - "The principles of scientific research and methodology"
       - "How research outputs are usually shared, for example in journals and at conferences"
       - "How the Swedish research system is organised, including universities and funding bodies"
+    technical:
+      - "Basic computer knowledge"
+
 
   learning_outcomes:
     - "Explain what Open Science is, and how it is being implemented in Swedish academia through national guidelines and policies"

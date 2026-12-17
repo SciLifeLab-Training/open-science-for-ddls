@@ -13,7 +13,7 @@ team:
       affiliation: "SciLifeLab Training Hub"
       email: "ineke.luijten@scilifelab.se"
       course_contact: true
-      bio: ""
+      bio: "Ineke develops and delivers cross-disciplinary training modules on Open Science and FAIR principles. She is a member of the Open Science community and a strong advocate for Open Science and FAIR."
       orcid: "https://orcid.org/0000-0001-5768-275X"
       linkedin: "https://www.linkedin.com/in/inekeluijten/"
       github: "https://github.com/InekeL"
@@ -29,7 +29,7 @@ team:
       affiliation: "SciLifeLab Data Centre"
       email: ""
       course_contact: false
-      bio: ""
+      bio: "Joanna is a former researcher who now works across research communities, promoting and providing expertise in Research Data Management and Open Science practices. She is also an active member of the CoARA working group at Uppsala University."
       orcid: "https://orcid.org/0009-0002-6665-2856"
       linkedin: "https://www.linkedin.com/in/joanna-sendecka-0a19ab8b/"
       github: ""
@@ -39,17 +39,16 @@ team:
 
     - given_names: "Jill"
       family_names: "Jaworski"
-      # TODO: add Jill's email, bio, ORCID, LinkedIn and photo.
       roles:
         - Instructor
       job_title: "Scientific Training Officer"
       affiliation: "SciLifeLab Training Hub"
-      email: ""
+      email: "jillian.jaworski@scilifelab.se"
       course_contact: false
       bio: ""
-      orcid: ""
-      linkedin: ""
+      orcid: "https://orcid.org/0009-0006-2607-5256"
+      linkedin: "https://www.linkedin.com/in/jill-jaworski-01102481/"
       github: ""
       website: ""
-      image: ""
+      image: "img/photos/JillJaworski.jpeg"
       citation_author: true
