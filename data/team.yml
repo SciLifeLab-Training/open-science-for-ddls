@@ -1,0 +1,49 @@
+# Founders and contributors of the training for the landing page. See the README on the template's main branch.
+
+team:
+  members:
+  - given_names: Ineke
+    family_names: Luijten
+    roles:
+    - Founder
+    affiliation: SciLifeLab Training Hub
+    orcid: https://orcid.org/0000-0001-5768-275X
+    email: ineke.luijten@scilifelab.se
+    course_contact: true
+    citation_author: true
+  - given_names: Kristen
+    family_names: Schroeder
+    roles:
+    - Contributor
+    affiliation: SciLifeLab Training Hub
+    orcid: https://orcid.org/0000-0002-6271-4530
+    email: ''
+    course_contact: false
+    citation_author: true
+  - given_names: Joanna
+    family_names: Sendecka
+    roles:
+    - Contributor
+    affiliation: SciLifeLab Data Centre
+    orcid: https://orcid.org/0009-0002-6665-2856
+    email: ''
+    course_contact: false
+    citation_author: true
+  - given_names: Yvonne
+    family_names: Kallberg
+    roles:
+    - Contributor
+    affiliation: SciLifeLab Data Centre
+    orcid: https://orcid.org/0000-0002-3977-9600
+    email: ''
+    course_contact: false
+    citation_author: false
+  - given_names: Markus
+    family_names: Englund
+    roles:
+    - Contributor
+    affiliation: NBIS
+    orcid: https://orcid.org/0000-0003-1688-7112
+    email: ''
+    course_contact: false
+    citation_author: false

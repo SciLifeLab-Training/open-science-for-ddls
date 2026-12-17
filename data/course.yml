@@ -1,0 +1,49 @@
+# The training as a whole for the landing page. See the README on the template's main branch.
+
+course:
+  title: Open Science for DDLS researchers
+  subtitle: Applying Swedish Open Science standards in data-driven life science research.
+  description: This 1 hp course teaches Data-Driven Life Science (DDLS) research school scientists
+    how to apply Swedish Open Science standards in their daily research. It covers key stages
+    of the research lifecycle, from planning a research project, to sharing results, to science
+    communication and researcher evaluation. Self-study assignments before and after an in-person
+    workshop at the annual DDLS Research School retreat combine with interactive lectures
+    and group work.
+  learning_outcomes:
+  - Get acquainted with Open Science principles and how they will be implemented into Swedish
+    academia within the coming years
+  - Develop a foundational understanding of how to apply Open Science principles at key stages
+    of a research project
+  keywords:
+  - Open Science
+  - Open Access
+  - Good research practice
+  - Researcher evaluation
+  - Citizen science
+  - Science communication
+  - Data-driven life science
+  topics:
+  - Open Science in Sweden
+  - Planning and design
+  - Open Access publishing
+  - Researcher evaluation
+  - Science communication and citizen science
+  language: English
+  target_audience: Researchers in the SciLifeLab Data-Driven Life Science (DDLS) programme,
+    in particular the DDLS Research School.
+  expertise_level: Beginner
+  organizers:
+  - SciLifeLab Training Hub
+  funding: []
+  reuse:
+    licence: CC BY 4.0
+    licence_url: https://creativecommons.org/licenses/by/4.0/
+    licence_id: ''
+    subjects:
+    - name: Data management
+      url: http://edamontology.org/topic_3071
+    doi: ''
+    release_date: ''
+    website_url: ''
+    zenodo_communities: []
+    preferred_citation: ''

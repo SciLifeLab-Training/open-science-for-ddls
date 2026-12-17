@@ -1,0 +1,19 @@
+# All instances of the training, newest first for the landing page. See the README on the template's main branch.
+
+instances:
+- slug: '2603'
+  label: March 2026
+  status: current
+  visible: true
+  show_in_hero: true
+  instance_url: ./2603/
+  registration_url: ''
+  sort_key: 202603
+- slug: '2503'
+  label: March 2025
+  status: previous
+  visible: true
+  show_in_hero: false
+  instance_url: ./2503/
+  registration_url: ''
+  sort_key: 202503
