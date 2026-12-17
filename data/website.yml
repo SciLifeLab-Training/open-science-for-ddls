@@ -18,6 +18,9 @@ website:
       combines self-study assignments with an in-person workshop at the annual DDLS Research
       School retreat on 19 March 2026. Start with the assignments under Content, and see the
       Preparation page for what to complete before the workshop.
+    image:
+      src: img/ddls-welcome-graphic.svg
+      alt: A DNA double helix that loosens into a network of data points
   registration:
     enabled: false
   pages:

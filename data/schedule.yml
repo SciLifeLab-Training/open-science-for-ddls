@@ -1,5 +1,32 @@
 events:
 
+  - title: "Assignment 1: The Swedish academic framework"
+    type: self_study
+    group: "Before the workshop"
+    start: 2026-02-23T00:00
+    end: 2026-03-18T23:59
+    location: ""
+    people: []
+    content: "content/before/assignment-1.qmd"
+
+  - title: "Assignment 2: OS in Sweden: what, why, how and who?"
+    type: self_study
+    group: "Before the workshop"
+    start: 2026-02-23T00:00
+    end: 2026-03-18T23:59
+    location: ""
+    people: []
+    content: "content/before/assignment-2.qmd"
+
+  - title: "Assignment 3: Types of Open Access publishing"
+    type: self_study
+    group: "Before the workshop"
+    start: 2026-02-23T00:00
+    end: 2026-03-18T23:59
+    location: ""
+    people: []
+    content: "content/before/assignment-3.qmd"
+
   - title: "1. Open Science in Sweden"
     type: lecture
     group: "Workshop"
@@ -45,7 +72,7 @@ events:
     end: 2026-03-19T15:00
     location: "DDLS Research School retreat"
     people:
-      - "Ineke Luijten"
+      - "Kristen Schroeder"
     content: "content/workshop/session-3.qmd"
 
   - title: "Coffee break"
@@ -64,7 +91,7 @@ events:
     end: 2026-03-19T16:45
     location: "DDLS Research School retreat"
     people:
-      - "Ineke Luijten"
+      - "Joanna Sendecka"
     content: "content/workshop/session-4.qmd"
 
   - title: "Wrap-up and post-course assignment"
@@ -75,4 +102,13 @@ events:
     location: "DDLS Research School retreat"
     people:
       - "Ineke Luijten"
+    content: "content/after/assignment-4.qmd"
+
+  - title: "Assignment 4: Citizen science and science communication"
+    type: self_study
+    group: "After the workshop"
+    start: 2026-03-20T00:00
+    end: 2026-04-17T23:59
+    location: ""
+    people: []
     content: "content/after/assignment-4.qmd"

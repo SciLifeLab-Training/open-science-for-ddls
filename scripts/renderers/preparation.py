@@ -902,7 +902,7 @@ def render_preparation(preparation, course):
     )
 
     html.append(
-        '<h1 class="course-page-title">Prepare for the training</h1>'
+        '<h1 class="course-page-title">Prepare for the course</h1>'
     )
 
     if preparation.get("intro"):
@@ -933,12 +933,12 @@ def render_preparation(preparation, course):
 
         html.append(
             '<div class="course-page-contact-title">'
-            'Questions about the training?'
+            'Questions about the course?'
             '</div>'
         )
 
         html.append(
-            "<p>Get in touch with the training team.</p>"
+            "<p>Get in touch with the team.</p>"
         )
 
         html.append(

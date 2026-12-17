@@ -3,6 +3,7 @@ title: "Assignment 1: The Swedish academic framework"
 order: 1
 ---
 
+
 ::: {.callout-tip}
 ### About
 **Purpose:**   
@@ -21,6 +22,8 @@ Upon completion of this assignment, participants will be able to:
 Read the content below, answer the reflection questions in the [Google form](https://docs.google.com/forms/d/e/1FAIpQLSeL9FVqZh-cmhYqeutL1VlcTa5IFY9Mwc78WYweexVBVBmRbw/viewform?usp=dialog) and submit.
 :::
 
+<br>
+
 ## Introduction
 Welcome to *Open Science in the Swedish Context*! In this course, we explore what Open Science is, why it is becoming a policy priority in Sweden, and how it is implemented across the Swedish research system, from government and funders to universities and individual researchers.   
 Throughout the course, the focus is on **you as a PhD student**. Open Science increasingly shapes how research is planned, conducted, and communicated, and you will examine what this means in practice for your own project. We will clarify who is responsible for what, what expectations apply to you, and what support structures are available.  
@@ -31,11 +34,11 @@ Before diving into Open Science, it is essential to first understand how the Swe
 Understanding the answers to these questions is key to knowing what you as a researcher in Sweden **can, must, and cannot do** with regard to Open Science, often in ways that aren’t immediately visible in your day-to-day work. A basic grasp of how the system is organised will make it easier to understand later discussions about data sharing, open access publishing, research infrastructures, and other Open Science practices.
 
 
-<h3>
+<h4>
   <img src="../../img/icon_law.png" alt="law"
        style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
   Who sets the rules?
-</h3>
+</h4>
 First, it’s useful to understand how PhD education and research are governed at the national level. In Sweden, the [Government and the Riksdag (the Swedish parliament)](https://www.regeringen.se/other-languages/english---how-sweden-is-governed/) are responsible for higher education and research. Even if you rarely interact with them directly, their decisions shape many aspects of your PhD life, from what degrees universities can award, to how research is funded, to which rules apply to your research practice.  
 
 The government and parliament shape PhD education and research direction in three main ways (click to expand and find out more):
@@ -50,14 +53,14 @@ The basic rules for higher education and research in Sweden are laid down in nat
 - [The Higher Education Ordinance](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/), which contains more detailed provisions on degrees, admissions, employment, and study programmes 
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> These laws define the formal boundaries of your PhD work, from your right to academic freedom, to how your education is structured, assessed, and governed. Many everyday decisions (course requirements, supervision, examination, employment conditions) ultimately trace back to this legislation. </span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> These laws define the formal boundaries of your PhD work, from your right to academic freedom, to how your education is structured, assessed, and governed. Many everyday decisions (course requirements, supervision, examination, employment conditions) ultimately trace back to this legislation. </span>
 
 :::
 
 The Government also sets the medium-term strategic direction for Swedish research through a national research policy bill published every four years. [The current bill (2025–2028)](https://www.regeringen.se/rattsliga-dokument/proposition/2024/12/prop.-20242560) highlights priorities such as research excellence, internationalisation, innovation, and openness and influences how public research funding is distributed. 
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> National research priorities influence what kind of research is funded and encouraged. Open Science has been explicitly highlighted in research policy bills since 2016, which is why expectations around data sharing, publications, and transparency increasingly shape PhD projects. </span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> National research priorities influence what kind of research is funded and encouraged. Open Science has been explicitly highlighted in research policy bills since 2016, which is why expectations around data sharing, publications, and transparency increasingly shape PhD projects. </span>
 
 :::
 </details>
@@ -84,7 +87,7 @@ Awarded by public agencies as well as private research funders and organisations
     The remaining 20% of external competitive funding comes from private companies, EU funding schemes (e.g. The EU Framework Programme for Research and Innovation, currently [Horizon Europe](https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en)), and other funding streams.   
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> How your research is funded matters. Funding sources can shape project timelines, reporting requirements, data management plans, and expectations around open access and data sharing. Understanding who funds your work helps you anticipate these requirements early, rather than discovering them (too) late in the project.</span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> How your research is funded matters. Funding sources can shape project timelines, reporting requirements, data management plans, and expectations around open access and data sharing. Understanding who funds your work helps you anticipate these requirements early, rather than discovering them (too) late in the project.</span>
 
 :::
 </details>
@@ -103,7 +106,7 @@ To make sure universities follow the rules, several independent government agenc
 - The Swedish Council for Higher Education ([Universitets- och högskolerådet, UHR](https://www.uhr.se/en/start/about-the-council/)) focuses on admissions, recognition of qualifications, international mobility, and information about higher education.
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> You rarely interact with these agencies directly, but they shape the framework around your PhD, including degree standards, quality assurance, and institutional responsibilities. When disputes, delays, or formal issues arise, these bodies define what universities are required to provide and uphold.</span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> You rarely interact with these agencies directly, but they shape the framework around your PhD, including degree standards, quality assurance, and institutional responsibilities. When disputes, delays, or formal issues arise, these bodies define what universities are required to provide and uphold.</span>
 
 :::
 </details>
@@ -111,11 +114,11 @@ To make sure universities follow the rules, several independent government agenc
 Taken together, national laws, funding rules, and oversight bodies set the broad framework for how Swedish academia works. At this level, priorities for Open Science are established and shape the funding and support available for putting it into practice. For you as a PhD student, this means that expectations around openness (e.g. open access publishing, data management, transparency, and research integrity) aren’t just local preferences at your university, but  increasingly backed by national policies and laws. 
 
 
-<h3>
+<h4>
   <img src="../../img/icon_university.png" alt="law"
        style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
   What do universities decide?
-</h3>
+</h4>
 
 Although Sweden’s higher education system is nationally regulated, universities are given a lot of freedom in how research and education is carried out. The Government sets overarching goals, which means that all Swedish universities share a common mission that includes:
 
@@ -134,7 +137,7 @@ How universities specifically fulfil this mission is however largely up to them.
 There is thus no nationally fixed curriculum and no central planning of how much research or education should be done in specific fields. This institutional autonomy is a defining characteristic of the Swedish system.
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> Your everyday PhD experience (e.g. supervision structures, course offerings, research culture, expectations, and support) is shaped primarily by your university, not by the national system. This is why PhD conditions can differ significantly between institutions, even within the same discipline.</span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> Your everyday PhD experience (e.g. supervision structures, course offerings, research culture, expectations, and support) is shaped primarily by your university, not by the national system. This is why PhD conditions can differ significantly between institutions, even within the same discipline.</span>
 
 :::
 
@@ -144,11 +147,11 @@ Because the national framework deliberately leaves room for interpretation, univ
 ## Openness built into the Swedish academic system
 Between national policy and university-level decision-making, there are some core principles in Swedish academia that apply to ***all*** Swedish universities. These rules are the same everywhere and are **not optional**, they are built into law and long-standing academic practice. Even though they are not labelled as “Open Science”, they set clear expectations around transparency, access, and responsibility in research. For you, this means there is a shared baseline for how research in Sweden should be carried out, documented, and shared, regardless of where you are enrolled.
 
-<h3>
+<h4>
   <img src="../../img/icon_academic_freedom.png" alt="law"
        style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
   Academic freedom
-</h3> 
+</h4> 
 The first foundational principle is ***academic freedom***, which is protected in the Higher Education Act. In Sweden, universities are legally required to safeguard academic freedom as a core condition for research and education. In practice, this means that all researchers — including you as a PhD student — have the right to:
 
 - choose and refine their research questions
@@ -159,14 +162,14 @@ Universities have to not only respect your academic freedom, but also actively p
 At the same time, academic freedom is not unlimited. It comes with clear responsibilities. The Higher Education Act emphasises academic integrity and good research practice, meaning that you are expected to conduct your research ethically, transparently, and responsibly. To better understand the ethical principles, regulations, and responsibilities that apply to your research, see [Good Research Practice 2024](https://www.vr.se/english/analysis/reports/our-reports/2025-07-03-good-research-practice-2024.html), a report published by the Swedish Research Council.
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> Academic freedom gives you room to shape your research and how you communicate it, but it also means you are responsible for following good research practice, documenting your work properly, and engaging honestly with the research community.</span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> Academic freedom gives you room to shape your research and how you communicate it, but it also means you are responsible for following good research practice, documenting your work properly, and engaging honestly with the research community.</span>
 :::
 
-<h3>
+<h4>
   <img src="../../img/icon_document.png" alt="law"
        style="width:30px; height:30px; vertical-align:middle; margin-right:8px;">
   The principle of public access ('Allmän handling') 
-</h3> 
+</h4> 
 
 The second foundational principle is ***transparency in research***. In Sweden, this is not only a scientific ideal but a legal requirement. Under the [Freedom of the Press Ordinance](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/tryckfrihetsforordning-1949105_sfs-1949-105/) (Tryckfrihetsförordningen, 1949:105), the public ("allmänheten") has a constitutional right to access ***allmänna handlingar (official public documents)*** held by public authorities. Because public universities are classified as public authorities, many documents created or held within universities fall under this principle.
 
@@ -189,15 +192,15 @@ Ethical approvals, data protection legislation (GDPR), and secrecy rules can the
 From an Open Science perspective, the principle of public access sets **transparency as the default** in publicly funded research in Sweden. Openness is assumed unless there are clear legal or ethical reasons not to share. This is why careful documentation, traceability, and responsible data management are central to Swedish research governance and Open Science, and why these practices matter directly in your everyday PhD work.
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> Research notes, emails, reports, and datasets connected to your work may be subject to public access requests. This makes careful documentation, data management, and awareness of legal protections especially important.</span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> Research notes, emails, reports, and datasets connected to your work may be subject to public access requests. This makes careful documentation, data management, and awareness of legal protections especially important.</span>
 :::
 
 
-<h3>
+<h4>
   <img src="../../img/icon_education.jpg" alt="law"
        style="width:70px; height:70px; vertical-align:middle; margin-right:8px;">
   The teacher's exemption ('Lärarundantaget') 
-</h3> 
+</h4> 
 The third foundational legal principle that is applied in Swedish academia is the ***lärarundantaget (teacher’s exemption)***. Unlike in many other countries, this means that **teachers and researchers (including PhD students) generally retain the rights to materials they create in the course of their academic work**, rather than these rights automatically transferring to the university as the employer. This give you a comparatively strong position when it comes to ownership of your academic work!
 
 For PhD students, *lärarundantaget* primarily affects intellectual property, such as novel methods, software, algorithms, materials, or therapeutics. If your PhD project develops any of these, you typically have significant influence over how your work is used, shared, or further developed, including whether, when, and how it is made openly available. Some data and materials in projects involving intellectual property might be legitimately exempt from open access requirements, including:
@@ -210,7 +213,7 @@ From an Open Science perspective, *lärarundantaget* can be seen as a double-edg
 This means that as a PhD student, you carry the responsibility to make informed decisions about what, when, and how to share your work. Understanding these boundaries early helps you balance openness with ethical, legal, and strategic considerations, ensuring that your research is both responsible and maximally reusable whenever possible.
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> <em>Lärarundantaget</em> gives you the flexibility to support Open Science by retaining the rights to your work, but it also means you must actively consider legal, ethical, and contractual limits when sharing data, code, or results during your PhD.</span>
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> <em>Lärarundantaget</em> gives you the flexibility to support Open Science by retaining the rights to your work, but it also means you must actively consider legal, ethical, and contractual limits when sharing data, code, or results during your PhD.</span>
 :::
 
 ## Reflection questions

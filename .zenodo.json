@@ -1,7 +1,7 @@
 {
   "title": "Open Science for DDLS researchers",
   "upload_type": "lesson",
-  "description": "<p>This 1 hp course is designed to teach Data-Driven Life Science (DDLS) research school scientists how to apply Swedish Open Science standards in their daily research. The course covers key stages of the research lifecycle, from planning a research project, to sharing results, to science communication and researcher evaluation. Through interactive lectures, guest speakers, and practical assignments, participants explore Open Science in the Swedish academic framework, transparency practices in project planning, Open Access publishing, researcher evaluation, and citizen science. Self-study assignments before and after the in-person workshop at the DDLS Research School retreat complete the course.</p>\n<p>Training dates: 2026-02-23 – 2026-04-17.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science-for-ddls/2603/\">https://scilifelab-training.github.io/open-science-for-ddls/2603/</a></p>",
+  "description": "<p>Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2026, the course combines four self-study assignments with an interactive, in-person workshop at the DDLS Research School retreat on 19 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.</p>\n<p>Training dates: 2026-02-23 – 2026-04-17.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/open-science-for-ddls/2603/\">https://scilifelab-training.github.io/open-science-for-ddls/2603/</a></p>",
   "creators": [
     {
       "name": "Luijten, Ineke",
@@ -9,20 +9,21 @@
       "orcid": "0000-0001-5768-275X"
     },
     {
-      "name": "Schroeder, Kristen",
-      "affiliation": "SciLifeLab Training Hub",
-      "orcid": "0000-0002-6271-4530"
-    },
-    {
       "name": "Sendecka, Joanna",
       "affiliation": "SciLifeLab Data Centre",
       "orcid": "0009-0002-6665-2856"
+    },
+    {
+      "name": "Schroeder, Kristen",
+      "affiliation": "SciLifeLab Training Hub",
+      "orcid": "0000-0002-6271-4530"
     }
   ],
   "keywords": [
     "Open Science",
     "Open Access",
-    "Good research practice",
+    "Preregistration",
+    "Research transparency",
     "Researcher evaluation",
     "Citizen science",
     "Science communication",

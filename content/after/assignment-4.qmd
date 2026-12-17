@@ -39,11 +39,11 @@ Science communication is the practice of sharing scientific knowledge, methods, 
 
 Unlike in many countries where science communication is encouraged but optional, in Sweden it is a legal obligation. **The [Higher Education Act (1992:1434)](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/), establishes science communication as a core responsibility of Swedish universities alongside education and research** (see [Assignment 1](../before/assignment-1.qmd)). In Swedish, this is also refereed to as universities' **'tredje uppgiften'** (the third mission). Universities are required to interact with the surrounding society and to ensure that knowledge and competence developed in academic settings benefit the wider community.  
 
-<h3>
+<h4>
   <img src="../../img/icon_why.png" alt="why"
        style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
   Why does it matter? 
-</h3> 
+</h4> 
 
 There are several reasons why science communication is a core responsibility of 
 doing research in Sweden, the most important being the following:
@@ -63,11 +63,11 @@ your science. Whatch the video below to get a broader overview:
 Course #1 — Greg Foot (2019)*</small> 
 
 
-<h3>
+<h4>
   <img src="../../img/icon_group.png" alt="group"
        style="width:50px; height:35px; vertical-align:middle; margin-right:8px;">
   Who do you want to engage, and how? 
-</h3> 
+</h4> 
 
 Effective science communication starts with knowing who you are trying to reach 
 and choosing the right channel to reach them. The audiences for science 
@@ -103,11 +103,11 @@ Course #2 — Greg Foot (2019)*</small>
 Course #3 — Greg Foot (2019)*</small>   
 
 
-<h3>
+<h4>
   <img src="../../img/icon_support.png" alt="support"
        style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
   Support for science communication in Sweden 
-</h3>
+</h4>
 
 
 In practice, science communication is not an add-on to your role as a PhD student in Sweden, it is part of it. This does not mean you are expected to run a science blog and a Twitter account and give public lectures simultaneously, but it does mean that thinking about how your research connects to the world outside academia is a legitimate and valued part of your work, and that support exists to help you do it.You are not expected to figure out how to communicate your science alone. Sweden has a strong infrastructure for supporting researchers who want to engage with broader audiences.
@@ -135,7 +135,7 @@ Major Swedish research funders recognise science communication as an essential p
 - The Wallenberg Foundations are Sweden's largest private research funders and actively prioritise research dissemination and public engagement as part of their funding philosophy
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> Science communication is 
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> Science communication is 
 part of your job description as a researcher in Sweden. You do not need to do everything at once or become a social media influencer, but thinking about who outside academia might benefit from your research, and finding one accessible way to reach them, is a reasonable and valued expectation at any career stage. Your institution's communication team, national organisations like Vetenskap & Allmänhet, 
 and your funders' own platforms are all there to help you do this without starting from scratch.</span>
 
@@ -153,11 +153,11 @@ To further explore the fundamentals of citizen science, please watch the video b
 <small>*The awesome power of citizen science| SciShow (2016)*</small>   
 
 
-<h3>
+<h4>
   <img src="../../img/icon_citizenscience.png" alt="citizen science"
        style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
   Citizen science in Sweden 
-</h3>
+</h4>
 
 Sweden has a strong and growing citizen science community, with projects spanning biodiversity monitoring, environmental research, health sciences, and digital humanities. Vetenskap & Allmänhet plays a key role in promoting citizen science in Sweden by coordinating various projects that engage the public in hands-on research. Examples include [The Plastic Experiment](https://forskarfredag.se/2024/04/09/resultat-ar-har-fran-sveriges-storsta-plastexperiment/), [The Star-Spotting Experiment](https://forskarfredag.se/researchers-night/mass-experiments/the-star-spotting-experiment-2019/), and [The Food Waste Experiment (Svinnkollen)](https://forskarfredag.se/massexperiment/svinnkollen/). 
     
@@ -169,11 +169,11 @@ Other examples of citizen science in Sweden include:
 - [Luftdata](https://luftdata.se/): A citizen science project that enables individuals across Sweden to contribute to air quality monitoring by building and installing their own low-cost air pollution sensors. The collected data is openly shared, providing real-time insights into particulate matter (PM) levels and helping scientists, policymakers, and the public understand local air pollution trends.   
 
 
-<h3>
+<h4>
   <img src="../../img/icon_lightbulb.png" alt="lightbulb"
        style="width:40px; height:40px; vertical-align:middle; margin-right:8px;">
   Citizen science in your own project
-</h3>
+</h4>
 
 Although citizen science sits within the *communicate and involve* stage of the 
 Open Science workflow, it is not simply something you add at the end of a project to disseminate findings. Quite the opposite: it can be **built into your research from the start**. In the *planning and design* stage, you might consider whether members of the public could contribute to data collection, help validate observations, or even inform the research questions themselves. Designing for citizen participation early means your methodology, data formats, and consent 
@@ -185,7 +185,7 @@ For research involving sensitive data, highly specialised methods, or significan
 participation in this specific project, and at which stage?". 
 
 ::: {.callout}
-<span style="color:#A7C947;"><strong>PhD takeaway:</strong> Citizen science is worth considering already at the planning stage of your project. Ask yourself whether there is a meaningful role for public participation in your research, whether that is data collection, observation validation, or something else entirely, and whether your project design could accommodate it from the start. Not every project is suited to citizen science, but for projects where it does fit, building it in early is far more 
+<span style="color:#045c64;"><strong>PhD takeaway:</strong> Citizen science is worth considering already at the planning stage of your project. Ask yourself whether there is a meaningful role for public participation in your research, whether that is data collection, observation validation, or something else entirely, and whether your project design could accommodate it from the start. Not every project is suited to citizen science, but for projects where it does fit, building it in early is far more 
 effective than trying to add it later.</span>
 
 :::
@@ -202,10 +202,3 @@ In this assignment, you will delve deeper into science communication and citizen
 :::
 
 
-
-**Well done on completing the assignment! You have now completed the course, congratulations!**
-
-::: {.callout-warning title="Course certificate"}
-If you have completed all the assignments and attended the in-person workshop, you can request a course certificate by emailing ineke.luijten@scilifelab.se
-
-:::

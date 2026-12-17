@@ -3,20 +3,20 @@
 cff-version: 1.2.0
 message: If you use or reuse these training materials, please cite them as below.
 title: Open Science for DDLS researchers
-abstract: This 1 hp course is designed to teach Data-Driven Life Science (DDLS) research school scientists how to apply Swedish Open Science standards in their daily research. The course covers key stages of the research lifecycle, from planning a research project, to sharing results, to science communication and researcher evaluation. Through interactive lectures, guest speakers, and practical assignments, participants explore Open Science in the Swedish academic framework, transparency practices in project planning, Open Access publishing, researcher evaluation, and citizen science. Self-study assignments before and after the in-person workshop at the DDLS Research School retreat complete the course.
+abstract: Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2026, the course combines four self-study assignments with an interactive, in-person workshop at the DDLS Research School retreat on 19 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
 authors:
 - family-names: Luijten
   given-names: Ineke
   affiliation: SciLifeLab Training Hub
   orcid: https://orcid.org/0000-0001-5768-275X
-- family-names: Schroeder
-  given-names: Kristen
-  affiliation: SciLifeLab Training Hub
-  orcid: https://orcid.org/0000-0002-6271-4530
 - family-names: Sendecka
   given-names: Joanna
   affiliation: SciLifeLab Data Centre
   orcid: https://orcid.org/0009-0002-6665-2856
+- family-names: Schroeder
+  given-names: Kristen
+  affiliation: SciLifeLab Training Hub
+  orcid: https://orcid.org/0000-0002-6271-4530
 contact:
 - family-names: Luijten
   given-names: Ineke
@@ -26,7 +26,8 @@ contact:
 keywords:
 - Open Science
 - Open Access
-- Good research practice
+- Preregistration
+- Research transparency
 - Researcher evaluation
 - Citizen science
 - Science communication

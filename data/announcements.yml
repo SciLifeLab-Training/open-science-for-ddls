@@ -1,0 +1,16 @@
+announcements:
+  intro: >
+    Updates and important information about the course. Check this page regularly before and during the course.
+  items:
+  
+    - date: 2026-04-18
+      title: "Help us to improve the course"
+      text: >
+        Leave anonymous feedback in the [course feedback form](https://docs.google.com/forms/d/15v2-AdwIMUTl8FCXC0ww3DFGT40oJ6FCsPIOjRSNNYo/edit)
+
+  
+    - date: 2026-04-17
+      title: "Get a course certificate"
+      text: >
+        Complete all assignments, attend the in-person workshop, and then email
+        ineke.luijten@scilifelab.se to receive your certificate of attendance.

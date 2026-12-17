@@ -4,18 +4,18 @@ course:
   # See the template's README for what each field does.
 
   title: "Open Science for DDLS researchers"
-  subtitle: "Applying Swedish Open Science standards in data-driven life science research."
+  subtitle: "Practical Open Science for data-driven life science, from project plan to publication and beyond."
   description: >
-    This 1 hp course is designed to teach Data-Driven Life Science (DDLS)
-    research school scientists how to apply Swedish Open Science standards in
-    their daily research. The course covers key stages of the research
-    lifecycle, from planning a research project, to sharing results, to science
-    communication and researcher evaluation. Through interactive lectures, guest
-    speakers, and practical assignments, participants explore Open Science in the
-    Swedish academic framework, transparency practices in project planning, Open
-    Access publishing, researcher evaluation, and citizen science. Self-study
-    assignments before and after the in-person workshop at the DDLS Research
-    School retreat complete the course.
+    Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed.  This 1 hp course
+    for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows
+    what that means for your own research. Following the research lifecycle,
+    you explore transparent project planning and preregistration, Open Access
+    publishing, how researcher evaluation is changing, and how to engage the
+    public through citizen science and science communication. In 2026, the
+    course combines four self-study assignments with an interactive, in-person
+    workshop at the DDLS Research School retreat on 19 March, with practical
+    exercises, group work and discussion. You leave ready to put Open Science
+    into practice in your own projects.
 
   credits:
     value: 1
@@ -31,28 +31,34 @@ course:
     - "Self-study assignments before and after the workshop"
     - "An in-person workshop with presentations, group work and discussion"
 
-  location: "DDLS Research School annual retreat"
+  location: "Skogshem & Wijk"
   language: "English"
 
   target_audience: >
-    Researchers in the SciLifeLab Data-Driven Life Science (DDLS) programme,
-    in particular the DDLS Research School.
+    PhD students and postdocs in the SciLifeLab Data-Driven Life Science
+    (DDLS) Research School. No prior experience of Open Science is needed.
   expertise_level: "Beginner"
 
   prerequisites:
     knowledge:
-      - "Principles of scientific research and methodology"
-      - "How research outputs are typically disseminated (e.g. journals, conferences)"
-      - "The structure of the Swedish research system, including universities and funding bodies"
+      - "The principles of scientific research and methodology"
+      - "How research outputs are usually shared, for example in journals and at conferences"
+      - "How the Swedish research system is organised, including universities and funding bodies"
+    technical:
+      - "Basic computer knowledge"
 
   learning_outcomes:
-    - "Get acquainted with Open Science principles and how they will be implemented into Swedish academia within the coming years"
-    - "Develop a foundational understanding of how to apply Open Science principles at key stages of a research project"
+    - "Explain what Open Science is, and how it is being implemented in Swedish academia through national guidelines and policies"
+    - "Apply transparency practices, such as preregistration and registered reports, when planning a research project"
+    - "Compare Open Access publishing routes and choose a suitable one for your own research output"
+    - "Describe how researcher evaluation is changing, and which research outputs can be recognised and credited"
+    - "Communicate your research to a broad audience, and explain how citizen science can engage the public in research"
 
   keywords:
     - "Open Science"
     - "Open Access"
-    - "Good research practice"
+    - "Preregistration"
+    - "Research transparency"
     - "Researcher evaluation"
     - "Citizen science"
     - "Science communication"

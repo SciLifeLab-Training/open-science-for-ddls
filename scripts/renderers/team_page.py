@@ -7,8 +7,8 @@ def render_team_page(team):
 
     role_sections = [
         (
-            "Training leads",
-            "Training leads are responsible for the overall development, coordination, and delivery of the training.",
+            "Lead",
+            "The course lead is responsible for the overall development, coordination, and delivery of the training.",
             "Training lead",
             "course-team-grid-leads",
         ),
@@ -38,12 +38,12 @@ def render_team_page(team):
 
     html.append(
         '<div class="course-page-label">'
-        'Training team'
+        'Course team'
         '</div>'
     )
 
     html.append(
-        '<h1 class="course-page-title">Meet the training team</h1>'
+        '<h1 class="course-page-title">Meet the team</h1>'
     )
 
     if team.get("intro"):

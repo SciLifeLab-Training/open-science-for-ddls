@@ -3,9 +3,9 @@
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*Applying Swedish Open Science standards in data-driven life science research.*
+*Practical Open Science for data-driven life science, from project plan to publication and beyond.*
 
-This 1 hp course is designed to teach Data-Driven Life Science (DDLS) research school scientists how to apply Swedish Open Science standards in their daily research. The course covers key stages of the research lifecycle, from planning a research project, to sharing results, to science communication and researcher evaluation. Through interactive lectures, guest speakers, and practical assignments, participants explore Open Science in the Swedish academic framework, transparency practices in project planning, Open Access publishing, researcher evaluation, and citizen science. Self-study assignments before and after the in-person workshop at the DDLS Research School retreat complete the course.
+Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2026, the course combines four self-study assignments with an interactive, in-person workshop at the DDLS Research School retreat on 19 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -23,8 +23,8 @@ given) and is published as its own website.
 - **Dates:** 2026-02-23 – 2026-04-17
 - **Duration:** Self-study (23 Feb – 18 Mar), a one-day workshop (19 Mar) and self-study (20 Mar – 17 Apr)
 - **Mode:** In-person
-- **Location:** DDLS Research School annual retreat
-- **Target audience:** Researchers in the SciLifeLab Data-Driven Life Science (DDLS) programme, in particular the DDLS Research School.
+- **Location:** Skogshem & Wijk
+- **Target audience:** PhD students and postdocs in the SciLifeLab Data-Driven Life Science (DDLS) Research School. No prior experience of Open Science is needed.
 - **Expertise level:** Beginner
 - **Language:** English
 - **Version:** 2603
@@ -35,8 +35,11 @@ given) and is published as its own website.
 
 After completing this training, participants will be able to:
 
-- Get acquainted with Open Science principles and how they will be implemented into Swedish academia within the coming years
-- Develop a foundational understanding of how to apply Open Science principles at key stages of a research project
+- Explain what Open Science is, and how it is being implemented in Swedish academia through national guidelines and policies
+- Apply transparency practices, such as preregistration and registered reports, when planning a research project
+- Compare Open Access publishing routes and choose a suitable one for your own research output
+- Describe how researcher evaluation is changing, and which research outputs can be recognised and credited
+- Communicate your research to a broad audience, and explain how citizen science can engage the public in research
 <!-- /generated:learning-outcomes -->
 
 ## Repository contents
@@ -70,8 +73,8 @@ format and assessment of this instance.
 | Name | Role | Author | ORCID | Affiliation |
 |------|------|--------|-------|-------------|
 | Ineke Luijten | Training lead | Yes | [0000-0001-5768-275X](https://orcid.org/0000-0001-5768-275X) | SciLifeLab Training Hub |
-| Kristen Schroeder | Contributor | Yes | [0000-0002-6271-4530](https://orcid.org/0000-0002-6271-4530) | SciLifeLab Training Hub |
-| Joanna Sendecka | Contributor | Yes | [0009-0002-6665-2856](https://orcid.org/0009-0002-6665-2856) | SciLifeLab Data Centre |
+| Joanna Sendecka | Instructor | Yes | [0009-0002-6665-2856](https://orcid.org/0009-0002-6665-2856) | SciLifeLab Data Centre |
+| Kristen Schroeder | Instructor | Yes | [0000-0002-6271-4530](https://orcid.org/0000-0002-6271-4530) | SciLifeLab Training Hub |
 
 Only authors are credited in the [citation](#citation), and as creators on Zenodo.
 <!-- /generated:contributors -->
@@ -92,7 +95,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Luijten, I.; Schroeder, K.; Sendecka, J. Open Science for DDLS researchers. Version 2603. https://scilifelab-training.github.io/open-science-for-ddls/2603/
+> Luijten, I.; Sendecka, J.; Schroeder, K. Open Science for DDLS researchers. Version 2603. https://scilifelab-training.github.io/open-science-for-ddls/2603/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

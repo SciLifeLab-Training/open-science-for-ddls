@@ -6,13 +6,22 @@ practicalities:
     retreat organisers.
 
   venue:
-    name: "DDLS Research School annual retreat"
-    address: ""
+    name: "Skogshem & Wijk, at the annual DDLS Research School retreat"
+    address: |
+      Hustegavägen 01
+      181 24 Lidingö
+      Sweden
     room: ""
     instructions: ""
-    map_url: ""
+    map_url: "https://www.openstreetmap.org/?mlat=59.36714&mlon=18.22442#map=16/59.36714/18.22442"
 
   additional:
+
+    - title: "About the retreat"
+      content: >
+        [Click here](https://www.scilifelab.se/event/ddls-research-school-annual-meeting-2/) for more information about the DDLS Research School annual meeting.
+
+
     - title: "What to bring"
       content: >
         Participants need to bring a laptop.

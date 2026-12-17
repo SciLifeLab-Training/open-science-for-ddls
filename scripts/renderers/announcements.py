@@ -132,7 +132,7 @@ There are currently no announcements.
         '</div>'
     )
 
-    html.append('<h1 class="course-page-title">Training updates</h1>')
+    html.append('<h1 class="course-page-title">Course updates</h1>')
 
     if intro:
         html.append(

@@ -10,6 +10,31 @@ MONTHS = [
 ]
 
 
+def is_period(event):
+    """True for an event that starts and ends on different days, such as
+    a self-study period or an assignment. These show dates, not times."""
+    return event["start"].date() != event["end"].date()
+
+
+def short_date(moment):
+    """E.g. "Feb 17"."""
+    return f"{MONTHS[moment.month - 1].title()} {moment.day}"
+
+
+def date_range(start, end):
+    """E.g. "Feb 17 – Mar 20"."""
+    return f"{short_date(start)} – {short_date(end)}"
+
+
+def sort_key(event):
+    """Timed events are ordered by their start. Periods are ordered by
+    their end, so a self-study period before a workshop comes before the
+    workshop day, and one after the workshop comes after it."""
+    if is_period(event):
+        return (event["end"], event["start"])
+    return (event["start"], event["end"])
+
+
 def render_schedule(events, course):
 
     if not events:
@@ -72,7 +97,7 @@ def render_schedule(events, course):
     # Group events by course day
     # ------------------------------------------------------------------
 
-    events = sorted(events, key=lambda event: event["start"])
+    events = sorted(events, key=sort_key)
 
     grouped = OrderedDict()
 
@@ -90,11 +115,21 @@ def render_schedule(events, course):
 
     for group, day_events in grouped.items():
 
-        first = day_events[0]["start"]
+        # A group with timed events is labelled with its day; a group
+        # with only periods is labelled with the dates it covers.
+        timed = [event for event in day_events if not is_period(event)]
 
-        weekday = first.strftime("%A")
-        day = first.day
-        month = MONTHS[first.month - 1].title()
+        if timed:
+            first = timed[0]["start"]
+            weekday = first.strftime("%A")
+            day_label = f"{weekday}, {short_date(first)}"
+            heading = f"{group} – {day_label}"
+        else:
+            day_label = date_range(
+                min(event["start"] for event in day_events),
+                max(event["end"] for event in day_events),
+            )
+            heading = f"{group} ({day_label})"
 
         day_id = group.lower().replace(" ", "-")
 
@@ -114,7 +149,7 @@ def render_schedule(events, course):
 </div>
 
 <div class="course-schedule-day-date">
-{weekday}, {month} {day}
+{day_label}
 </div>
 
 </button>
@@ -132,7 +167,10 @@ def render_schedule(events, course):
             start_time = event["start"]
             end_time = event["end"]
 
-            time = f"{start_time:%H:%M}–{end_time:%H:%M}"
+            if is_period(event):
+                time = date_range(start_time, end_time)
+            else:
+                time = f"{start_time:%H:%M}–{end_time:%H:%M}"
 
             event_type = event["type"].replace("_", " ").title()
             event_class = event["type"].lower().replace("_", "-")
@@ -218,7 +256,7 @@ id="{day_id}"
 class="course-schedule-day">
 
 <h2 class="course-schedule-day-heading">
-{group} – {weekday}, {month} {day}
+{heading}
 </h2>
 
 {''.join(rows)}
