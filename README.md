@@ -3,9 +3,9 @@
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
-*Applying Swedish Open Science standards in data-driven life science research.*
+*Practical Open Science for data-driven life science, from project plan to publication and beyond.*
 
-This 1 hp course teaches Data-Driven Life Science (DDLS) research school scientists how to apply Swedish Open Science standards in their daily research. It covers key stages of the research lifecycle, from planning a research project, to sharing results, to science communication and researcher evaluation. Self-study assignments before and after an in-person workshop at the annual DDLS Research School retreat combine with interactive lectures and group work.
+Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. The course combines self-study assignments with an interactive, in-person workshop at the annual DDLS Research School retreat, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.
 <!-- /generated:header -->
 
 <!-- Write this yourself -->
@@ -22,7 +22,7 @@ as its own website.
 ## Training information
 
 - **Website:** <https://scilifelab-training.github.io/open-science-for-ddls/>
-- **Target audience:** Researchers in the SciLifeLab Data-Driven Life Science (DDLS) programme, in particular the DDLS Research School.
+- **Target audience:** PhD students and postdocs in the SciLifeLab Data-Driven Life Science (DDLS) Research School. No prior experience of Open Science is needed.
 - **Expertise level:** Beginner
 - **Language:** English
 <!-- /generated:course-information -->
@@ -32,8 +32,11 @@ as its own website.
 
 After completing this training, participants will be able to:
 
-- Get acquainted with Open Science principles and how they will be implemented into Swedish academia within the coming years
-- Develop a foundational understanding of how to apply Open Science principles at key stages of a research project
+- Explain what Open Science is, and how it is being implemented in Swedish academia through national guidelines and policies
+- Apply transparency practices, such as preregistration and registered reports, when planning a research project
+- Compare Open Access publishing routes and choose a suitable one for your own research output
+- Describe how researcher evaluation is changing, and which research outputs can be recognised and credited
+- Communicate your research to a broad audience, and explain how citizen science can engage the public in research
 <!-- /generated:learning-outcomes -->
 
 ## Training instances

@@ -1,0 +1,8 @@
+::: {.section-title .instances-band__title}
+All training instances
+:::
+
+::: {.instance-grid .instance-grid--band}
+- [March 2026](<./2603/>){.instance-pill .instance-pill--current}
+- [March 2025](<./2503/>){.instance-pill}
+:::

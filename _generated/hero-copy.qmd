@@ -1,0 +1,7 @@
+:::{.hero__title}
+Open Science for DDLS researchers
+:::
+
+:::{.hero__subtitle}
+Practical Open Science for data-driven life science, from project plan to publication and beyond.
+:::
