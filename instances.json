@@ -1,0 +1,16 @@
+{
+  "instances": [
+    {
+      "slug": "2603",
+      "label": "March 2026",
+      "status": "current",
+      "url": "./2603/"
+    },
+    {
+      "slug": "2503",
+      "label": "March 2025",
+      "status": "previous",
+      "url": "./2503/"
+    }
+  ]
+}
