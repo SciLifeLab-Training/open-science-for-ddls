@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.3.340">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>8. References</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../img/favicon.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<div class="course-content-page-shell">
+
+<div class="template-banner previous-instance-banner" data-instance="2503" hidden="">
+<p><strong>This is an older instance of this training.</strong> For the latest information, visit the newest training instance: <a href="#"><span data-current-label=""></span> →</a></p>
+</div>
+<script>
+(function () {
+  var banner = document.currentScript.previousElementSibling;
+  var slug = banner && banner.dataset.instance;
+  if (!slug || !window.fetch) {
+    return;
+  }
+
+  var path = window.location.pathname;
+  var position = path.indexOf("/" + slug + "/");
+  if (position < 0) {
+    return;
+  }
+
+  var root = window.location.origin + path.slice(0, position + 1);
+
+  fetch(root + "instances.json", { cache: "no-cache" })
+    .then(function (response) {
+      return response.ok ? response.json() : null;
+    })
+    .then(function (data) {
+      var instances = (data && data.instances) || [];
+      var self = instances.filter(function (item) {
+        return item.slug === slug;
+      })[0];
+      var current = instances.filter(function (item) {
+        return item.status === "current";
+      })[0];
+
+      if (!self || !current || self.status !== "previous") {
+        return;
+      }
+
+      var link = banner.querySelector("a");
+      link.href = new URL(current.url, root).href;
+      banner.querySelector("[data-current-label]").textContent = current.label;
+      banner.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
+
+
+    <div class="course-navbar">
+
+        <div class="course-navbar-layout">
+
+            <div class="course-navbar-content">
+
+                <div class="course-navbar-title">
+
+<h1>Open Science for DDLS researchers</h1>
+
+                </div>
+
+                <div class="course-navbar-menu">
+
+                    <div class="course-navbar-links">
+
+<a class="course-navbar-link" href="../../index.html" data-page="index.qmd">Overview</a>
+<a class="course-navbar-link" href="../../content/index.html" data-page="content/index.qmd">Content</a>
+<a class="course-navbar-link" href="../../schedule.html" data-page="schedule.qmd">Schedule</a>
+<div class="course-navbar-dropdown">
+<button class="course-navbar-link course-navbar-dropdown-toggle" type="button" aria-haspopup="true">Information<i class="bi bi-chevron-down course-navbar-dropdown-icon"></i></button>
+<div class="course-navbar-dropdown-menu">
+<a class="course-navbar-dropdown-link" href="../../preparation.html" data-page="preparation.qmd">Preparation</a>
+<a class="course-navbar-dropdown-link" href="../../practicalities.html" data-page="practicalities.qmd">Practicalities</a>
+<a class="course-navbar-dropdown-link" href="../../team.html" data-page="team.qmd">Team</a>
+<a class="course-navbar-dropdown-link" href="../../syllabus.html" data-page="syllabus.qmd">Syllabus</a>
+<a class="course-navbar-dropdown-link" href="../../faq.html" data-page="faq.qmd">FAQ</a>
+</div>
+</div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="course-navbar-brand">
+
+<img src="" data-course-asset="img/scilifelab-logo-full-neg.png" alt="SciLifeLab" class="course-navbar-logo course-navbar-logo-full" style="height: 46px; width: auto;">
+<img src="" data-course-asset="img/scilifelab-logo-neg.png" alt="" class="course-navbar-logo course-navbar-logo-symbol" style="height: 46px; width: auto;">
+
+            </div>
+
+        </div>
+
+    </div>
+
+<nav class="course-content-navigation" aria-label="Course content">
+    <div class="course-content-navigation-inner">
+        <button class="course-content-navigation-arrow course-content-navigation-arrow-left" type="button" tabindex="-1" aria-hidden="true">
+            <i class="bi bi-chevron-left"></i>
+        </button>
+        <div class="course-content-navigation-scroll">
+<a class="course-content-navigation-toggle course-content-navigation-introduction" href="" data-content-page="index.html">
+    Introduction
+</a>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Self-study before the workshop: Good Research Practice">
+        Good Research Practice
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/overview.html">
+    Good Research Practice: overview
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/introduction.html">
+    1. Introduction to Good Research Practice
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/acquiring-funding.html">
+    2. GRP in acquiring funding
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/experimental-research.html">
+    3. GRP in experimental research
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/collaboration.html">
+    4. GRP in (inter)national collaboration
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/publishing-and-reviewing.html">
+    5. GRP in publishing and reviewing
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/scientific-misconduct.html">
+    6. Scientific misconduct
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/grp-and-open-science.html">
+    7. GRP and Open Science
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="good-research-practice/references.html">
+    8. References
+</a>
+</div>
+</div>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Self-study before the workshop: pre-course assignments">
+        Pre-course
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="pre-course/pre-course-assignments.html">
+    Pre-course assignments
+</a>
+</div>
+</div>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="In-person workshop, 20 March 2025">
+        Workshop
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="workshop/open-science-in-sweden.html">
+    1. Open Science in Sweden
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="workshop/planning-and-design.html">
+    2. Open Science in project planning &amp; design
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="workshop/sharing-and-publishing.html">
+    3. Open Science in project sharing &amp; publishing
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="workshop/researcher-evaluation.html">
+    4. Open Science in researcher evaluation
+</a>
+</div>
+</div>
+<div class="course-content-navigation-dropdown">
+    <button class="course-content-navigation-toggle" type="button" aria-haspopup="true" aria-expanded="false" title="Self-study after the workshop: citizen science &amp; science communication">
+        Citizen science
+        <i class="bi bi-chevron-down course-content-navigation-icon"></i>
+    </button>
+    <div class="course-content-navigation-menu">
+<a class="course-content-navigation-link" href="" data-content-page="citizen-science/overview.html">
+    Citizen science &amp; science communication: overview
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="citizen-science/introduction.html">
+    1. Introduction to science communication and citizen science
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="citizen-science/essentials.html">
+    2. Essentials of science communication and citizen science
+</a>
+<a class="course-content-navigation-link" href="" data-content-page="citizen-science/assignment.html">
+    3. Assignment: write a popular scientific summary
+</a>
+</div>
+</div>
+</div>
+        <button class="course-content-navigation-arrow course-content-navigation-arrow-right" type="button" tabindex="-1" aria-hidden="true">
+            <i class="bi bi-chevron-right"></i>
+        </button>
+    </div>
+</nav></div>
+
+<script>
+
+document.documentElement.classList.add("course-content-page");
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const pageShell = document.querySelector(
+        ".course-content-page-shell"
+    );
+
+    const footer = document.querySelector(".landing-footer");
+
+
+    /*
+     * Move the generated content-page site chrome
+     * outside Quarto's main-content / TOC grid.
+     */
+
+    if (pageShell) {
+        const quartoContent =
+            document.querySelector("#quarto-content");
+
+        if (quartoContent) {
+            document.body.insertBefore(
+                pageShell,
+                quartoContent
+            );
+        } else {
+            document.body.insertBefore(
+                pageShell,
+                document.body.firstChild
+            );
+        }
+    }
+
+    const quartoGrid = document.querySelector("#quarto-content");
+
+    if (footer) {
+        (quartoGrid || document.body).appendChild(footer);
+    }
+
+    const pathname = window.location.pathname;
+    const contentMarker = "/content/";
+
+    const siteRoot = pathname.includes(contentMarker)
+        ? pathname.split(contentMarker)[0] + "/"
+        : "/";
+
+    const contentPath = pathname.includes(contentMarker)
+        ? pathname.split(contentMarker)[1].replace(/^\/+|\/+$/g, "")
+        : "";
+
+    const currentContentPage =
+        !contentPath || contentPath === "index"
+            ? "index.html"
+            : contentPath;
+
+    /*
+     * --------------------------------------------------------------------------
+     * Course content navigation links
+     * --------------------------------------------------------------------------
+     */
+    document.querySelectorAll(
+        ".course-content-navigation a[data-content-page]"
+    ).forEach(function (link) {
+        const page = link.dataset.contentPage;
+        const href = siteRoot + "content/" + page;
+
+        link.href = href;
+
+        if (currentContentPage === page) {
+            if (link.classList.contains(
+                "course-content-navigation-introduction"
+            )) {
+                link.classList.add(
+                    "course-content-navigation-toggle-active"
+                );
+            } else {
+                link.classList.add(
+                    "course-content-navigation-link-active"
+                );
+
+                const dropdown = link.closest(
+                    ".course-content-navigation-dropdown"
+                );
+
+                if (dropdown) {
+                    const toggle = dropdown.querySelector(
+                        ".course-content-navigation-toggle"
+                    );
+
+                    if (toggle) {
+                        toggle.classList.add(
+                            "course-content-navigation-toggle-active"
+                        );
+                    }
+                }
+            }
+        }
+    });
+
+    /*
+     * --------------------------------------------------------------------------
+     * Previous / next page navigation
+     * Show only the navigation for the current content page.
+     * --------------------------------------------------------------------------
+     */
+    document.querySelectorAll(
+        ".course-content-next-navigation[data-content-next-from]"
+    ).forEach(function (navigation) {
+        const isCurrentPage =
+            navigation.dataset.contentNextFrom === currentContentPage;
+
+        navigation.hidden = !isCurrentPage;
+
+        if (isCurrentPage) {
+            navigation.querySelectorAll(
+                "a[data-content-navigation-page]"
+            ).forEach(function (link) {
+                link.href =
+                    siteRoot + "content/" +
+                    link.dataset.contentNavigationPage;
+            });
+        }
+    });
+
+    /*
+     * Move the active navigation outside Quarto's content grid,
+     * directly before the footer.
+     */
+    const activePageNavigation = document.querySelector(
+        ".course-content-next-navigation:not([hidden])"
+    );
+
+    if (activePageNavigation) {
+        const pageFooter = document.querySelector(".landing-footer");
+        
+        if (pageFooter) {
+            pageFooter.parentNode.insertBefore(
+                activePageNavigation,
+                pageFooter
+            );
+        } else {
+            (quartoGrid || document.body).appendChild(activePageNavigation);
+        }
+    }
+
+    /*
+     * --------------------------------------------------------------------------
+     * Main course navbar links
+     * --------------------------------------------------------------------------
+     */
+    const isContentPage = pathname.includes("/content/");
+    const currentPage = pathname.split("/").pop() || "index.html";
+
+    document.querySelectorAll(
+        ".course-navbar-link, .course-navbar-dropdown-link"
+    ).forEach(function (link) {
+        const page = link.dataset.page;
+
+        if (!page) {
+            return;
+        }
+
+        let href;
+
+        if (page === "content/index.qmd") {
+            href = siteRoot + "content/index.html";
+        } else {
+            href = siteRoot + page.replace(".qmd", ".html");
+        }
+
+        link.href = href;
+
+        if (
+            isContentPage
+                ? page === "content/index.qmd"
+                : href.endsWith(currentPage)
+        ) {
+            link.classList.add("course-navbar-link-active");
+        }
+    });
+
+    /*
+     * --------------------------------------------------------------------------
+     * Course assets
+     * --------------------------------------------------------------------------
+     */
+    document.querySelectorAll("[data-course-asset]").forEach(function (image) {
+        image.src = siteRoot + image.dataset.courseAsset;
+    });
+
+    /*
+     * --------------------------------------------------------------------------
+     * Course content dropdowns
+     *
+     * The navigation bar scrolls sideways, which would clip normally
+     * positioned menus, so open menus use position: fixed and are
+     * placed under their toggle here.
+     * --------------------------------------------------------------------------
+     */
+    const contentNavScroll = document.querySelector(
+        ".course-content-navigation-scroll"
+    );
+
+    const contentDropdowns = document.querySelectorAll(
+        ".course-content-navigation-dropdown"
+    );
+
+    function positionContentMenu(dropdown) {
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+        const menu = dropdown.querySelector(
+            ".course-content-navigation-menu"
+        );
+
+        if (!toggle || !menu) {
+            return;
+        }
+
+        const rect = toggle.getBoundingClientRect();
+        const maxLeft = window.innerWidth - menu.offsetWidth - 8;
+
+        menu.style.top = (rect.bottom + 4) + "px";
+        menu.style.left = Math.max(8, Math.min(rect.left, maxLeft)) + "px";
+    }
+
+    function closeContentDropdown(dropdown) {
+        dropdown.classList.remove("is-open");
+
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+
+        if (toggle) {
+            toggle.setAttribute("aria-expanded", "false");
+        }
+    }
+
+    function closeAllContentDropdowns(except) {
+        document.querySelectorAll(
+            ".course-content-navigation-dropdown.is-open"
+        ).forEach(function (openDropdown) {
+            if (openDropdown !== except) {
+                closeContentDropdown(openDropdown);
+            }
+        });
+    }
+
+    function openContentDropdown(dropdown) {
+        closeAllContentDropdowns(dropdown);
+
+        dropdown.classList.add("is-open");
+
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+
+        if (toggle) {
+            toggle.setAttribute("aria-expanded", "true");
+        }
+
+        positionContentMenu(dropdown);
+    }
+
+    contentDropdowns.forEach(function (dropdown) {
+        const toggle = dropdown.querySelector(
+            ".course-content-navigation-toggle"
+        );
+
+        if (!toggle) {
+            return;
+        }
+
+        let closeTimer = null;
+
+        // Open on hover, for mouse users only.
+        dropdown.addEventListener("pointerenter", function (event) {
+            if (event.pointerType !== "mouse") {
+                return;
+            }
+
+            window.clearTimeout(closeTimer);
+            openContentDropdown(dropdown);
+        });
+
+        // Close shortly after the mouse leaves, so it can cross
+        // the small gap between the toggle and the menu.
+        dropdown.addEventListener("pointerleave", function (event) {
+            if (event.pointerType !== "mouse") {
+                return;
+            }
+
+            closeTimer = window.setTimeout(function () {
+                closeContentDropdown(dropdown);
+            }, 150);
+        });
+
+        // Toggle on click or tap (touchscreens and keyboard).
+        toggle.addEventListener("click", function (event) {
+            event.stopPropagation();
+
+            if (dropdown.classList.contains("is-open")) {
+                closeContentDropdown(dropdown);
+            } else {
+                openContentDropdown(dropdown);
+            }
+        });
+    });
+
+    // Close menus when clicking elsewhere or pressing Escape.
+    document.addEventListener("click", function () {
+        closeAllContentDropdowns(null);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeAllContentDropdowns(null);
+        }
+    });
+
+    // Keep open menus under their toggle while scrolling or resizing.
+    function repositionOpenContentMenus() {
+        document.querySelectorAll(
+            ".course-content-navigation-dropdown.is-open"
+        ).forEach(positionContentMenu);
+    }
+
+    window.addEventListener("resize", repositionOpenContentMenus);
+    window.addEventListener(
+        "scroll", repositionOpenContentMenus, { passive: true }
+    );
+
+    if (contentNavScroll) {
+        contentNavScroll.addEventListener(
+            "scroll", repositionOpenContentMenus, { passive: true }
+        );
+
+        // Scroll the current module into view, so it is visible
+        // when the bar is wider than the screen.
+        const activeToggle = contentNavScroll.querySelector(
+            ".course-content-navigation-toggle-active"
+        );
+
+        if (activeToggle) {
+            const activeItem =
+                activeToggle.closest(".course-content-navigation-dropdown")
+                || activeToggle;
+
+            contentNavScroll.scrollLeft =
+                activeItem.offsetLeft
+                - (contentNavScroll.clientWidth - activeItem.offsetWidth) / 2;
+        }
+    }
+
+    /*
+     * --------------------------------------------------------------------------
+     * Content navigation scroll indicators
+     * Show the fade and arrow on each side that has more modules.
+     * --------------------------------------------------------------------------
+     */
+    const contentNav = document.querySelector(".course-content-navigation");
+
+    function updateContentNavArrows() {
+        if (!contentNav || !contentNavScroll) {
+            return;
+        }
+
+        const maxScroll =
+            contentNavScroll.scrollWidth - contentNavScroll.clientWidth;
+
+        contentNav.classList.toggle(
+            "can-scroll-left",
+            contentNavScroll.scrollLeft > 1
+        );
+
+        contentNav.classList.toggle(
+            "can-scroll-right",
+            contentNavScroll.scrollLeft < maxScroll - 1
+        );
+    }
+
+    if (contentNav && contentNavScroll) {
+        contentNav.querySelectorAll(
+            ".course-content-navigation-arrow"
+        ).forEach(function (arrow) {
+            const direction = arrow.classList.contains(
+                "course-content-navigation-arrow-left"
+            ) ? -1 : 1;
+
+            arrow.addEventListener("click", function () {
+                contentNavScroll.scrollBy({
+                    left: direction * contentNavScroll.clientWidth * 0.7,
+                    behavior: "smooth"
+                });
+            });
+        });
+
+        contentNavScroll.addEventListener(
+            "scroll", updateContentNavArrows, { passive: true }
+        );
+        window.addEventListener("resize", updateContentNavArrows);
+
+        // Check again once fonts and images have loaded,
+        // since they can change the width of the modules.
+        window.addEventListener("load", updateContentNavArrows);
+
+        updateContentNavArrows();
+    }
+    
+    /*
+     * --------------------------------------------------------------------------
+     * TOC link navigation and active state
+     * --------------------------------------------------------------------------
+     */
+    function setActiveTocLink(selectedLink) {
+        document.querySelectorAll("#TOC .nav-link").forEach(function (link) {
+            link.classList.remove("active");
+            link.removeAttribute("aria-current");
+        });
+
+        selectedLink.classList.add("active");
+        selectedLink.setAttribute("aria-current", "location");
+    }
+
+    // Start with the first TOC item active when the page opens at the top.
+    window.addEventListener("load", function () {
+        const firstTocLink = document.querySelector("#TOC .nav-link");
+
+        if (firstTocLink && window.scrollY < 10) {
+            setActiveTocLink(firstTocLink);
+        }
+    });
+
+    // Navigate to and activate the selected section when a TOC item is clicked.
+    document.addEventListener("click", function (event) {
+        const link = event.target.closest(
+            '#TOC a[data-scroll-target]'
+        );
+
+        if (!link) {
+            return;
+        }
+
+        const target = document.querySelector(link.dataset.scrollTarget);
+
+        if (!target) {
+            return;
+        }
+
+        event.preventDefault();
+
+        history.pushState(null, "", link.href);
+
+        target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+        // Set it again after Quarto has processed the click.
+        setActiveTocLink(link);
+
+        window.setTimeout(function () {
+            setActiveTocLink(link);
+        }, 150);
+    }, true);
+});
+</script><script>
+(function () {
+  var training = "Open Science for DDLS researchers";
+
+  function apply() {
+    var path = window.location.pathname;
+    if (path.slice(-1) === "/") {
+      path += "index.html";
+    }
+
+    // The navigation link whose page this is. The longest match wins,
+    // so content/index.html is not taken for the overview page.
+    var best = null;
+    document.querySelectorAll("[data-page]").forEach(function (link) {
+      var target = "/" + link.dataset.page.replace(/\.qmd$/, ".html");
+      if (path.slice(-target.length) === target &&
+          (!best || target.length > best.target.length)) {
+        best = { target: target, label: link.textContent.trim() };
+      }
+    });
+
+    var page;
+    if (best && best.target === "/index.html") {
+      page = "";
+    } else if (best) {
+      page = best.label;
+    } else {
+      page = document.title.split(" \u2013 ")[0].trim();
+    }
+
+    document.title = page && page !== training
+      ? page + " \u2013 " + training
+      : training;
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", apply);
+  } else {
+    apply();
+  }
+})();
+</script>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">8. References</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+</header>
+
+<section id="swedish-laws" class="level3">
+<h3 data-anchor-id="swedish-laws"><strong>Swedish Laws</strong></h3>
+<ul>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/tryckfrihetsforordning-1949105_sfs-1949-105/">1949:105 The Freedom of the Press Ordinance</a>, ‘Tryckfrihetsförordning’, Justitiedepartementet, 1949</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1960729-om-upphovsratt-till-litterara-och_sfs-1960-729/">1960:729 on Copyright in Literary and Artistic Works</a>, ‘Om upphovsrätt till litterära och konstnärliga verk’, Justitiedepartementet, 1960</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-1967837_sfs-1967-837/">1967:837 Patent law</a>, ‘Patentlag’, Justitiedepartementet, 1967</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/arkivlag-1990782_sfs-1990-782/">1990:782 Archives Act</a>, ‘Arkivlag’, Kulturdepartementet, 1990</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskolelag-19921434_sfs-1992-1434/">1992:1434 The Higher Education Act</a>, ‘Högskolelag’, Utbildningsdepartement, 1992</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/hogskoleforordning-1993100_sfs-1993-100/">1993:100 Higher Education Ordinance</a>, ‘Högskoleförordning’, Utbildningsdepartement, 1993</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2000271-om-innesluten-anvandning-av_sfs-2000-271/">2000:271 on the Contained Use of Genetically Modified Organisms</a>, ‘Om innesluten användning av genetiskt modifierade organismer’, Klimat- och näringslivsdepartementet, 2000</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20001064-om-kontroll-av-produkter-med_sfs-2000-1064/">2000:1064 on the control of dual-use items and technical assistance</a>, ‘Om kontroll av produkter med dubbla användningsområden och av tekniskt bistånd’, Utrikesdepartementet, 2000</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20021086-om-utsattning-av-genetiskt_sfs-2002-1086/">2002:1086 on the Release of Genetically Modified Organisms into the Environment</a>, ‘Om utsättning av genetiskt modifierade organismer i miljön’, Klimat- och näringslivsdepartementet, 2002</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2003460-om-etikprovning-av-forskning-som_sfs-2003-460/">2003:460 Swedish Ethical Review Act</a>, ‘Om etikprövning av forskning som avser människor’, Utbildningsdepartement, 2003</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2006351-om-genetisk-integritet-m.m_sfs-2006-351/">2006:351 on Genetic Integrity etc.</a>, ‘Om genetisk integritet m.m.’, Socialdepartementet, 2006</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/offentlighets-och-sekretesslag-2009400_sfs-2009-400/">2009:400 Public Access and Secrecy Act</a>, ‘Offentlighets- och sekretesslag’, Justitiedepartementet, 2009</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018218-med-kompletterande-bestammelser_sfs-2018-218/">2018:218 Supplementary provisions to the EU General Data Protection Regulation</a>, ‘Kompletterande bestämmelser till EU:s dataskyddsförordning’, Justitiedepartementet, 2018</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/djurskyddslag-20181192_sfs-2018-1192/">2018:1192 the Animal Welfare Act</a>, ‘Djurskyddslag’, Landsbygds- och infrastrukturdepartementet RSL, 2018</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/djurskyddsforordning-201966_sfs-2019-66/">2019:66 the Animal Welfare Ordinance</a>, ‘Djurskyddsförordning’, Landsbygds- och infrastrukturdepartementet RSL, 2019</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2019504-om-ansvar-for-god-forskningssed-och_sfs-2019-504/">2019:504 the Act on Responsibility for Good Research Practice and the Examination of Research Misconduct</a>, ‘Om ansvar för god forskningssed och prövning av oredlighet i forskning’, Utbildningsdepartement, 2019</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2021890-om-skydd-for-personer-som_sfs-2021-890/">2021:890 On whistleblower protection</a>, ‘Om skydd för personer som rapporterar om missförhållanden’, Arbetsmarknadsdepartementet ARM, 2021</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2022818-om-den-offentliga-sektorns_sfs-2022-818/">2022:818 On the Public Sector’s Access to Data</a>, ‘Om den offentliga sektorns tillgängliggörande av data’, Finansdepartementet, 2022</li>
+<li><a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/biobankslag-202338_sfs-2023-38/">2023:38 Biobank Act</a>, ‘Biobankslag’, Socialdepartementet, 2023</li>
+</ul>
+</section>
+<section id="european-union-regulations" class="level3">
+<h3 data-anchor-id="european-union-regulations"><strong>European Union Regulations</strong></h3>
+<ul>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32014R0511">EU 511/2014 Access and Benefit Sharing Regulation</a>, European Union, 2014</li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0536-20221205">EU 536/2014 Clinical trial regulation</a>, European Union, 2014</li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">EU 2016/679 Data Protection Regulation (GDPR)</a>, European Union, 2016</li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2021/821/oj/eng">EU 2021/821 Export Control of Dual-Use Items</a>, European Union, 2021</li>
+<li><a href="https://eur-lex.europa.eu/eli/reco/2021/1700/oj/eng">EU 2021/1700 Compliance Programs for Dual-Use Research</a>, European Union, 2021</li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689">EU 2024/1689 AI Regulation</a>, European Union, 2024</li>
+</ul>
+</section>
+<section id="additional-swedish-regulations" class="level3">
+<h3 data-anchor-id="additional-swedish-regulations"><strong>Additional Swedish regulations</strong></h3>
+<ul>
+<li><a href="https://www.stralsakerhetsmyndigheten.se/publikationer/foreskrifter/ssmfs-2018/ssmfs-20181/">SSMFS 2018:1</a>, ‘Om grundläggande bestämmelser för tillståndspliktig verksamhet med joniserande strålning’, Strålsäkerhetsmyndigheten, 2018</li>
+<li><a href="https://lagen.nu/sjvfs/2019:9">2019:9 SJVFS regulations and general advice around laboratory animals</a>, ‘Föreskrifter och allmänna råd om försöksdjur’, Jordbruksverket, 2019</li>
+<li><a href="https://www.government.se/legal-documents/2000/08/ds-200061/">DS2000:61 the Swedish Environmental Code</a>, Klimat- och näringslivsdepartementet, 2015</li>
+</ul>
+</section>
+<section id="guidelines" class="level3">
+<h3 data-anchor-id="guidelines"><strong>Guidelines</strong></h3>
+<ul>
+<li><a href="https://arriveguidelines.org/arrive-guidelines">The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research</a>. Percie du Sert N, Hurst V, Ahluwalia A, Alam S, Avey MT, Baker M, et al.&nbsp;(2020) <em>PLOS Biology</em> 18(7)</li>
+<li><a href="https://www.gida-global.org/care">CARE Principles for Indigenous Data Governance</a>. Global Indigenous Data Alliance, 2018</li>
+<li><a href="https://web.sciedu.ca/images/COPE/Ethical_Guidelines_For_Peer_Reviewers_2.pdf">COPE Ethical Guidelines for Peer Reviewers</a>. COPE Council, 2017</li>
+<li><a href="https://www.wma.net/policies-post/wma-declaration-of-helsinki/">the Declaration of Helsinki</a>. World Medical Association, 2024<br>
+</li>
+<li><a href="https://allea.org/wp-content/uploads/2023/06/European-Code-of-Conduct-Revised-Edition-2023.pdf">European Code of Conduct for Research Integrity</a>. ALLEA, 2023<br>
+</li>
+<li><a href="https://suhf.se/app/uploads/2023/04/SUHF-Checklist-Global-Responsible-Engagement-REC.-2023-4-230411-REVISED.pdf">Global responsible engagement: checklist</a>. the Association of Swedish Higher Education Institutions (SUHF), 2023</li>
+<li><a href="https://www.vr.se/uppdrag/etik/god-forskningssed---ny-utgava.html">Good Research Practice</a>. ‘God forskningssed’, VR, 2024</li>
+<li><a href="https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/guidelines-responsible-use-generative-ai-research-developed-european-research-area-forum-2024-03-20_en">Guidelines on the responsible use of generative AI in research developed by the European Research Area Forum</a>. European Commission, 2024</li>
+<li><a href="https://suhf.se/app/uploads/2023/09/REK-2020-3-REV-Vagledning-for-larosatens-arbete-med-att-forebygga-hantera-och-folja-upp-misstankar-om-avvikelser-fran-god-forskningssed-REVIDERAD-2023.pdf">Guidance for higher education institutions’ work to prevent, manage and follow up on suspected deviations from good research practice</a>. ‘Vägledning för lärosätens arbete med att förebygga, hantera och följa upp misstankar om avvikelser från god forskningssed’, SUHF, 2023<br>
+</li>
+<li><a href="https://zenodo.org/records/8192478">Handbook on Whistleblower protection in research</a>. European Network for Research Integrity Offices (ENRIO), 2023</li>
+<li><a href="https://www.cbd.int/abs/text/default.shtml">the Nagoya Protocol</a>. Convention on Biological Diversity, 2010<br>
+</li>
+<li><a href="https://norecopa.no/PREPARE">PREPARE: Guidelines for planning animal research and testing)</a>. Smith, AJ, Clutton, RE, Lilley, E, Hansen KEA, Brattelid, T. (2018) <em>Laboratory Animals</em> 52(2):135-141</li>
+<li><a href="https://www.stint.se/wp-content/uploads/2022/09/STINT_Ansvarsfull-internation_web.pdf">Recommendations to higher education institutions on how to work with responsible internationalisation</a>. The Swedish Foundation for International Cooperation in Research and Higher Education (‘Stiftelsen för internationalisering av högre utbilndning och forskning’), 2022</li>
+<li><a href="https://www.scilifelab.se/code-of-conduct/">SciLifeLabs code of conduct</a>. SciLifeLab Operations Office, 2023<br>
+</li>
+<li><a href="https://www.globalcodeofconduct.org/wp-content/uploads/2023/06/The_TRUST_Code.pdf">The TRUST code, a global code of conduct of equitable research partnerships</a>. TRUST, 2018</li>
+<li><a href="https://www.naturvardsverket.se/4ac4da/contentassets/09859c1d752d445ab59f06c0544fe6e0/question-and-answer-users.pdf">User Guide - DECLARE NAGOYA IT system</a>.<br>
+</li>
+<li><a href="https://www.icmje.org/icmje-recommendations.pdf">The Vancouver recommendations</a>. International Committee of Medical Journal Editors (ICMJE), 2025</li>
+</ul>
+</section>
+<section id="relevant-organizations-in-sweden" class="level3">
+<h3 data-anchor-id="relevant-organizations-in-sweden"><strong>Relevant organizations in Sweden </strong></h3>
+<ul>
+<li><a href="https://biobanksverige.se">Biobank Sverige</a></li>
+<li><a href="https://etikprovningsmyndigheten.se">Etikprövningsmyndigheten</a></li>
+<li><a href="https://www.genteknik.se">Gentekniknämnden</a></li>
+<li><a href="https://jordbruksverket.se">Jordbruksverket</a></li>
+<li><a href="https://www.lakemedelsverket.se/sv">Läkemedelsverket</a></li>
+<li><a href="https://www.naturvardsverket.se">Naturvårdsverket</a></li>
+<li><a href="https://npof.se">Npof: Nämnden för prövning av oredlighet i forskning</a></li>
+<li><a href="https://www.onep.se/en/">Onep: Överklagandenämnden för etikprövning</a></li>
+<li><a href="https://smer.se">Statens medicinsk-etiska råd</a></li>
+<li><a href="https://www.stint.se">STINT: Stiftelsen för internationalisering av högre utbilndning och forskning</a></li>
+<li><a href="https://www.stralsakerhetsmyndigheten.se">Strålsäkerhetsmyndigheten</a></li>
+<li><a href="https://suhf.se">SUHF: Sveriges universitets- &amp; högskoleförbund</a></li>
+<li><a href="https://www.vr.se">Vetenskapsrådet</a></li>
+</ul>
+<hr>
+</section></main></div>
+<!-- 
+
+
+## Contributors
+
+- Ineke Luijten <a href="https://orcid.org/0000-0001-5768-275X" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a>
+- Sabina Anderberg <a href="https://orcid.org/0000-0002-3344-8130" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a>
+
+
+## Reuse  
+
+All materials from this session are available for re-use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="orcid"><img src="../../img/CCBY4.0.png" alt="" height="20"/></a>
+
+
+Please cite material as:   
+   
+> Ineke Luijten, Sabina Anderberg (2024) *Open Science in the Swedish context - session 1: Open Science in Sweden*. Retrieved from https://scilifelab-training.github.io/open-science/2505/Session1.html   
+
+<br>
+-->
+
+
+
+
+ <!-- /main -->
+<div class="course-content-next-navigation" hidden="" data-content-next-from="index.html">
+    <a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/overview.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Good Research Practice: overview →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/overview.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="index.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Introduction
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/introduction.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        1. Introduction to Good Research Practice →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/introduction.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/overview.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Good Research Practice: overview
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/acquiring-funding.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        2. GRP in acquiring funding →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/acquiring-funding.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/introduction.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 1. Introduction to Good Research Practice
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/experimental-research.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        3. GRP in experimental research →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/experimental-research.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/acquiring-funding.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 2. GRP in acquiring funding
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/collaboration.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        4. GRP in (inter)national collaboration →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/collaboration.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/experimental-research.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 3. GRP in experimental research
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/publishing-and-reviewing.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        5. GRP in publishing and reviewing →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/publishing-and-reviewing.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/collaboration.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 4. GRP in (inter)national collaboration
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/scientific-misconduct.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        6. Scientific misconduct →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/scientific-misconduct.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/publishing-and-reviewing.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 5. GRP in publishing and reviewing
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/grp-and-open-science.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        7. GRP and Open Science →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/grp-and-open-science.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/scientific-misconduct.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 6. Scientific misconduct
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="good-research-practice/references.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        8. References →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="good-research-practice/references.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/grp-and-open-science.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 7. GRP and Open Science
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="pre-course/pre-course-assignments.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Pre-course assignments →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="pre-course/pre-course-assignments.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="good-research-practice/references.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 8. References
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="workshop/open-science-in-sweden.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        1. Open Science in Sweden →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="workshop/open-science-in-sweden.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="pre-course/pre-course-assignments.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Pre-course assignments
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="workshop/planning-and-design.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        2. Open Science in project planning &amp; design →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="workshop/planning-and-design.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="workshop/open-science-in-sweden.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 1. Open Science in Sweden
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="workshop/sharing-and-publishing.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        3. Open Science in project sharing &amp; publishing →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="workshop/sharing-and-publishing.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="workshop/planning-and-design.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 2. Open Science in project planning &amp; design
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="workshop/researcher-evaluation.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        4. Open Science in researcher evaluation →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="workshop/researcher-evaluation.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="workshop/sharing-and-publishing.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 3. Open Science in project sharing &amp; publishing
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="citizen-science/overview.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        Citizen science &amp; science communication: overview →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="citizen-science/overview.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="workshop/researcher-evaluation.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 4. Open Science in researcher evaluation
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="citizen-science/introduction.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        1. Introduction to science communication and citizen science →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="citizen-science/introduction.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="citizen-science/overview.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← Citizen science &amp; science communication: overview
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="citizen-science/essentials.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        2. Essentials of science communication and citizen science →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="citizen-science/essentials.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="citizen-science/introduction.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 1. Introduction to science communication and citizen science
+    </span>
+</a><a class="course-content-next-link" href="" data-content-navigation-page="citizen-science/assignment.html">
+    <span class="course-content-next-label">Next</span>
+    <span class="course-content-next-title">
+        3. Assignment: write a popular scientific summary →
+    </span>
+</a>
+</div>
+<div class="course-content-next-navigation" hidden="" data-content-next-from="citizen-science/assignment.html">
+    <a class="course-content-prev-link" href="" data-content-navigation-page="citizen-science/essentials.html">
+    <span class="course-content-next-label">Previous</span>
+    <span class="course-content-next-title">
+        ← 2. Essentials of science communication and citizen science
+    </span>
+</a>
+</div>
+<div class="landing-footer"><div class="landing-footer__meta"><p>By SciLifeLab Training Hub. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><p>This website was built using the <a href="https://github.com/SciLifeLab-Training/scilifelab-training-template">SciLifeLab Training Webpage Template</a> and is hosted on GitHub Pages.</p></div><div class="landing-footer__actions"><a href="https://github.com/SciLifeLab-Training/open-science-for-ddls" class="landing-footer__image-link"><img src="" data-course-asset="img/github-neg.png" alt="GitHub repository" class="landing-footer__image"></a></div></div>
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+ <!-- /content -->
+
+
+
+</body></html>
