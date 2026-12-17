@@ -124,6 +124,8 @@ body {
 .course-links,
 .course-announcements,
 .course-team,
+.course-team-page,
+.course-preparation,
 .course-schedule {
     width: 100%;
     box-sizing: border-box;
@@ -492,9 +494,11 @@ body {
 /* Control the welcome graphic to the right of the welcome text. */
 .course-welcome-graphic {
     display: block;
-    height: 260px;
+    height: 340px;
     width: auto;
     max-width: none;
+    margin-left: auto;
+
 }
 
 /* Control the welcome graphic overflow on smaller screens. */
@@ -2513,6 +2517,10 @@ INFORMATION PAGES - SHARED STYLES
     width: 105px;
     height: 105px;
     border-radius: 50%;
+    /* Keep photos round and the same size: never let the text beside
+       them squeeze them, and crop rather than stretch. */
+    flex: 0 0 auto;
+    object-fit: cover;
 }
 
 /* Resize training lead cards photos. */
@@ -3406,17 +3414,6 @@ INFORMATION PAGES - SHARED STYLES
    TEAM Page
    -------------------------------------------------------------------------- */
 @media (max-width:1100px) {
-    .course-team-card-photo {
-        width: clamp(85px, 9.5vw, 105px);
-        height: clamp(85px, 9.5vw, 105px);
-        flex: 0 0 auto;
-    }
-
-    .course-team-grid-leads .course-team-card-photo {
-        width: clamp(90px, 10vw, 120px);
-        height: clamp(90px, 10vw, 120px);
-    }
-
     .course-team-card {
         min-width: 0;
     }

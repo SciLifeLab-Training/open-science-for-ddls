@@ -57,6 +57,7 @@ ul.task-list li input[type="checkbox"] {
     "search-submit-button-title": "Submit"
   }
 }</script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org/",
@@ -66,8 +67,8 @@ ul.task-list li input[type="checkbox"] {
     "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE"
   },
   "name": "Open Science for DDLS researchers",
-  "description": "This 1 hp course is designed to teach Data-Driven Life Science (DDLS) research school scientists how to apply Swedish Open Science standards in their daily research. The course covers key stages of the research lifecycle, from planning a research project, to sharing results, to science communication and researcher evaluation. Through interactive lectures, guest speakers, and practical assignments, participants explore Open Science in the Swedish academic framework, transparency practices in project planning, Open Access publishing, researcher evaluation, and citizen science. Self-study assignments before and after the in-person workshop at the DDLS Research School retreat complete the course.",
-  "keywords": "Open Science, Open Access, Good research practice, Researcher evaluation, Citizen science, Science communication, Data-driven life science",
+  "description": "Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course for the SciLifeLab Data-Driven Life Science (DDLS) Research School shows what that means for your own research. Following the research lifecycle, you explore transparent project planning and preregistration, Open Access publishing, how researcher evaluation is changing, and how to engage the public through citizen science and science communication. In 2026, the course combines four self-study assignments with an interactive, in-person workshop at the DDLS Research School retreat on 19 March, with practical exercises, group work and discussion. You leave ready to put Open Science into practice in your own projects.",
+  "keywords": "Open Science, Open Access, Preregistration, Research transparency, Researcher evaluation, Citizen science, Science communication, Data-driven life science",
   "about": [
     {
       "@type": "DefinedTerm",
@@ -82,17 +83,21 @@ ul.task-list li input[type="checkbox"] {
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "educationalLevel": "Beginner",
   "teaches": [
-    "Get acquainted with Open Science principles and how they will be implemented into Swedish academia within the coming years",
-    "Develop a foundational understanding of how to apply Open Science principles at key stages of a research project"
+    "Explain what Open Science is, and how it is being implemented in Swedish academia through national guidelines and policies",
+    "Apply transparency practices, such as preregistration and registered reports, when planning a research project",
+    "Compare Open Access publishing routes and choose a suitable one for your own research output",
+    "Describe how researcher evaluation is changing, and which research outputs can be recognised and credited",
+    "Communicate your research to a broad audience, and explain how citizen science can engage the public in research"
   ],
   "coursePrerequisites": [
-    "Principles of scientific research and methodology",
-    "How research outputs are typically disseminated (e.g. journals, conferences)",
-    "The structure of the Swedish research system, including universities and funding bodies"
+    "The principles of scientific research and methodology",
+    "How research outputs are usually shared, for example in journals and at conferences",
+    "How the Swedish research system is organised, including universities and funding bodies",
+    "Basic computer knowledge"
   ],
   "audience": {
     "@type": "Audience",
-    "audienceType": "Researchers in the SciLifeLab Data-Driven Life Science (DDLS) programme, in particular the DDLS Research School."
+    "audienceType": "PhD students and postdocs in the SciLifeLab Data-Driven Life Science (DDLS) Research School. No prior experience of Open Science is needed."
   },
   "provider": [
     {
@@ -113,22 +118,22 @@ ul.task-list li input[type="checkbox"] {
     },
     {
       "@type": "Person",
-      "name": "Kristen Schroeder",
-      "@id": "https://orcid.org/0000-0002-6271-4530",
-      "identifier": "https://orcid.org/0000-0002-6271-4530",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "SciLifeLab Training Hub"
-      }
-    },
-    {
-      "@type": "Person",
       "name": "Joanna Sendecka",
       "@id": "https://orcid.org/0009-0002-6665-2856",
       "identifier": "https://orcid.org/0009-0002-6665-2856",
       "affiliation": {
         "@type": "Organization",
         "name": "SciLifeLab Data Centre"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Kristen Schroeder",
+      "@id": "https://orcid.org/0000-0002-6271-4530",
+      "identifier": "https://orcid.org/0000-0002-6271-4530",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "SciLifeLab Training Hub"
       }
     }
   ],
@@ -140,7 +145,7 @@ ul.task-list li input[type="checkbox"] {
         "@id": "https://bioschemas.org/profiles/CourseInstance/1.0-RELEASE"
       },
       "courseMode": "In-person",
-      "location": "DDLS Research School annual retreat",
+      "location": "Skogshem & Wijk",
       "startDate": "2026-02-23",
       "endDate": "2026-04-17",
       "inLanguage": "en",
@@ -150,6 +155,26 @@ ul.task-list li input[type="checkbox"] {
           "name": "Ineke Luijten",
           "@id": "https://orcid.org/0000-0001-5768-275X",
           "identifier": "https://orcid.org/0000-0001-5768-275X",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SciLifeLab Training Hub"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Joanna Sendecka",
+          "@id": "https://orcid.org/0009-0002-6665-2856",
+          "identifier": "https://orcid.org/0009-0002-6665-2856",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "SciLifeLab Data Centre"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Kristen Schroeder",
+          "@id": "https://orcid.org/0000-0002-6271-4530",
+          "identifier": "https://orcid.org/0000-0002-6271-4530",
           "affiliation": {
             "@type": "Organization",
             "name": "SciLifeLab Training Hub"
@@ -262,7 +287,7 @@ Open Science for DDLS researchers
 Information<i class="bi bi-chevron-down course-navbar-dropdown-icon"></i>
 </button>
 <div class="course-navbar-dropdown-menu">
-<p><a class="course-navbar-dropdown-link" href="./preparation.html" data-page="preparation.qmd">Preparation</a> <a class="course-navbar-dropdown-link" href="./practicalities.html" data-page="practicalities.qmd">Practicalities</a> <a class="course-navbar-dropdown-link" href="./team.html" data-page="team.qmd">Team</a> <a class="course-navbar-dropdown-link" href="./syllabus.html" data-page="syllabus.qmd">Syllabus</a> <a class="course-navbar-dropdown-link" href="./faq.html" data-page="faq.qmd">FAQ</a></p>
+<p><a class="course-navbar-dropdown-link" href="./preparation.html" data-page="preparation.qmd">Preparation</a> <a class="course-navbar-dropdown-link" href="./practicalities.html" data-page="practicalities.qmd">Practicalities</a> <a class="course-navbar-dropdown-link" href="./announcements.html" data-page="announcements.qmd">Announcements</a> <a class="course-navbar-dropdown-link" href="./team.html" data-page="team.qmd">Team</a> <a class="course-navbar-dropdown-link" href="./syllabus.html" data-page="syllabus.qmd">Syllabus</a> <a class="course-navbar-dropdown-link" href="./faq.html" data-page="faq.qmd">FAQ</a></p>
 </div>
 </div>
 </div>
@@ -347,20 +372,23 @@ document.addEventListener("DOMContentLoaded", function () {
 <h1>Open Science for DDLS researchers</h1>
 <div class="course-welcome-meta">
 <p><span class="course-welcome-item"> <i class="bi bi-calendar2-event"></i> 23 Feb 2026 – 17 Apr 2026 </span></p>
-<p><span class="course-welcome-item"> <i class="bi bi-geo-alt"></i> DDLS Research School annual retreat </span></p>
+<p><span class="course-welcome-item"> <i class="bi bi-geo-alt"></i> Skogshem &amp; Wijk </span></p>
 </div>
 <section id="open-science-for-ddls-researchers-2026" class="level2">
 <h2 data-anchor-id="open-science-for-ddls-researchers-2026">Open Science for DDLS researchers 2026</h2>
 <p>Welcome to the 2026 instance of ‘Open Science for DDLS researchers’. The course combines self-study assignments with an in-person workshop at the annual DDLS Research School retreat on 19 March 2026. Start with the assignments under Content, and see the Preparation page for what to complete before the workshop.</p>
 </section>
 </section>
+<div class="course-welcome-image">
+<p><img src="img/ddls-welcome-graphic.svg" alt="A DNA double helix that loosens into a network of data points" class="course-welcome-graphic"></p>
+</div>
 </div>
 </div>
 <div class="course-upcoming-section">
-<div class="course-section-label">
+<div class="course-section-label course-upcoming-label">
 <p>NEXT UP</p>
 </div>
-<div class="course-upcoming" data-events="[{&quot;title&quot;: &quot;1. Open Science in Sweden&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T09:30:00&quot;, &quot;end&quot;: &quot;2026-03-19T11:00:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/workshop/session-1.html&quot;}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T11:00:00&quot;, &quot;end&quot;: &quot;2026-03-19T11:15:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;}, {&quot;title&quot;: &quot;2. OS in project planning &amp; design&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T11:15:00&quot;, &quot;end&quot;: &quot;2026-03-19T12:30:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/workshop/session-2.html&quot;}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T12:30:00&quot;, &quot;end&quot;: &quot;2026-03-19T13:30:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;}, {&quot;title&quot;: &quot;3. OS in project sharing &amp; publishing&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T13:30:00&quot;, &quot;end&quot;: &quot;2026-03-19T15:00:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/workshop/session-3.html&quot;}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T15:00:00&quot;, &quot;end&quot;: &quot;2026-03-19T15:15:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;}, {&quot;title&quot;: &quot;4. OS in researcher evaluation&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T15:15:00&quot;, &quot;end&quot;: &quot;2026-03-19T16:45:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/workshop/session-4.html&quot;}, {&quot;title&quot;: &quot;Wrap-up and post-course assignment&quot;, &quot;type&quot;: &quot;feedback&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T16:45:00&quot;, &quot;end&quot;: &quot;2026-03-19T17:00:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/after/assignment-4.html&quot;}]">
+<div class="course-upcoming" data-events="[{&quot;title&quot;: &quot;Assignment 1: The Swedish academic framework&quot;, &quot;type&quot;: &quot;self_study&quot;, &quot;group&quot;: &quot;Before the workshop&quot;, &quot;start&quot;: &quot;2026-02-23T00:00:00&quot;, &quot;end&quot;: &quot;2026-03-18T23:59:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;content/before/assignment-1.html&quot;, &quot;period&quot;: true}, {&quot;title&quot;: &quot;Assignment 2: OS in Sweden: what, why, how and who?&quot;, &quot;type&quot;: &quot;self_study&quot;, &quot;group&quot;: &quot;Before the workshop&quot;, &quot;start&quot;: &quot;2026-02-23T00:00:00&quot;, &quot;end&quot;: &quot;2026-03-18T23:59:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;content/before/assignment-2.html&quot;, &quot;period&quot;: true}, {&quot;title&quot;: &quot;Assignment 3: Types of Open Access publishing&quot;, &quot;type&quot;: &quot;self_study&quot;, &quot;group&quot;: &quot;Before the workshop&quot;, &quot;start&quot;: &quot;2026-02-23T00:00:00&quot;, &quot;end&quot;: &quot;2026-03-18T23:59:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;content/before/assignment-3.html&quot;, &quot;period&quot;: true}, {&quot;title&quot;: &quot;1. Open Science in Sweden&quot;, &quot;type&quot;: &quot;lecture&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T09:30:00&quot;, &quot;end&quot;: &quot;2026-03-19T11:00:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/workshop/session-1.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T11:00:00&quot;, &quot;end&quot;: &quot;2026-03-19T11:15:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;2. OS in project planning &amp; design&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T11:15:00&quot;, &quot;end&quot;: &quot;2026-03-19T12:30:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/workshop/session-2.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Lunch&quot;, &quot;type&quot;: &quot;lunch&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T12:30:00&quot;, &quot;end&quot;: &quot;2026-03-19T13:30:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;3. OS in project sharing &amp; publishing&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T13:30:00&quot;, &quot;end&quot;: &quot;2026-03-19T15:00:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Kristen Schroeder&quot;], &quot;content&quot;: &quot;content/workshop/session-3.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Coffee break&quot;, &quot;type&quot;: &quot;break&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T15:00:00&quot;, &quot;end&quot;: &quot;2026-03-19T15:15:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;4. OS in researcher evaluation&quot;, &quot;type&quot;: &quot;workshop&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T15:15:00&quot;, &quot;end&quot;: &quot;2026-03-19T16:45:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Joanna Sendecka&quot;], &quot;content&quot;: &quot;content/workshop/session-4.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Wrap-up and post-course assignment&quot;, &quot;type&quot;: &quot;feedback&quot;, &quot;group&quot;: &quot;Workshop&quot;, &quot;start&quot;: &quot;2026-03-19T16:45:00&quot;, &quot;end&quot;: &quot;2026-03-19T17:00:00&quot;, &quot;location&quot;: &quot;DDLS Research School retreat&quot;, &quot;people&quot;: [&quot;Ineke Luijten&quot;], &quot;content&quot;: &quot;content/after/assignment-4.html&quot;, &quot;period&quot;: false}, {&quot;title&quot;: &quot;Assignment 4: Citizen science and science communication&quot;, &quot;type&quot;: &quot;self_study&quot;, &quot;group&quot;: &quot;After the workshop&quot;, &quot;start&quot;: &quot;2026-03-20T00:00:00&quot;, &quot;end&quot;: &quot;2026-04-17T23:59:00&quot;, &quot;location&quot;: &quot;&quot;, &quot;people&quot;: [], &quot;content&quot;: &quot;content/after/assignment-4.html&quot;, &quot;period&quot;: true}]">
 <div class="course-upcoming-card">
 <div class="course-upcoming-day">
 <div class="course-upcoming-weekday">
@@ -456,9 +484,29 @@ Venue, travel, accommodation and other practical information
 <div class="course-section-label">
 <p>ANNOUNCEMENTS</p>
 </div>
-<div class="course-announcement-empty">
-<p>No active announcements.</p>
+<div class="course-announcement">
+<div class="course-announcement-date">
+18 April
 </div>
+<h3 class="course-announcement-title">
+Help us to improve the course
+</h3>
+<p>
+Leave anonymous feedback in the <a href="https://docs.google.com/forms/d/15v2-AdwIMUTl8FCXC0ww3DFGT40oJ6FCsPIOjRSNNYo/edit">course feedback form</a>
+</p>
+</div>
+<div class="course-announcement">
+<div class="course-announcement-date">
+17 April
+</div>
+<h3 class="course-announcement-title">
+Get a course certificate
+</h3>
+<p>
+Complete all assignments, attend the in-person workshop, and then email ineke.luijten@scilifelab.se to receive your certificate of attendance.
+</p>
+</div>
+<p><a class="course-announcements-link course-text-link" href="./announcements.html">View all announcements →</a></p>
 </div>
 </div>
 <div class="course-team">
@@ -477,6 +525,20 @@ Venue, travel, accommodation and other practical information
 </div>
 <div class="course-team-affiliation">
 <p>SciLifeLab Training Hub</p>
+</div>
+</div>
+</div>
+<div class="course-team-member">
+<p><img class="course-team-photo" src="img/photos/JoannaSendecka.jpeg" alt="Joanna Sendecka"></p>
+<div class="course-team-details">
+<div class="course-team-name">
+<p>Joanna Sendecka</p>
+</div>
+<div class="course-team-role">
+<p>Instructor</p>
+</div>
+<div class="course-team-affiliation">
+<p>SciLifeLab Data Centre</p>
 </div>
 </div>
 </div>
