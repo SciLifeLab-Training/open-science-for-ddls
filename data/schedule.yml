@@ -1,0 +1,79 @@
+events:
+
+  - title: "1. Open Science in Sweden"
+    type: lecture
+    group: "Workshop"
+    start: 2025-03-20T08:30
+    end: 2025-03-20T09:45
+    location: "Djurönäset, DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/workshop/open-science-in-sweden.qmd"
+
+  - title: "Coffee break"
+    type: break
+    group: "Workshop"
+    start: 2025-03-20T09:45
+    end: 2025-03-20T10:15
+    location: ""
+    people: []
+    content: ""
+
+  - title: "2. Open Science in project planning & design"
+    type: workshop
+    group: "Workshop"
+    start: 2025-03-20T10:15
+    end: 2025-03-20T11:30
+    location: "Djurönäset, DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/workshop/planning-and-design.qmd"
+
+  - title: "Lunch"
+    type: lunch
+    group: "Workshop"
+    start: 2025-03-20T11:30
+    end: 2025-03-20T12:30
+    location: ""
+    people: []
+    content: ""
+
+  - title: "3. Open Science in project sharing & publishing"
+    type: workshop
+    group: "Workshop"
+    start: 2025-03-20T12:30
+    end: 2025-03-20T14:15
+    location: "Djurönäset, DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/workshop/sharing-and-publishing.qmd"
+
+  - title: "Coffee break"
+    type: break
+    group: "Workshop"
+    start: 2025-03-20T14:15
+    end: 2025-03-20T14:45
+    location: ""
+    people: []
+    content: ""
+
+  - title: "4. Open Science in researcher evaluation"
+    type: workshop
+    group: "Workshop"
+    start: 2025-03-20T14:45
+    end: 2025-03-20T16:30
+    location: "Djurönäset, DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+      - "Joanna Sendecka"
+    content: "content/workshop/researcher-evaluation.qmd"
+
+  - title: "Wrap-up and post-course assignment"
+    type: feedback
+    group: "Workshop"
+    start: 2025-03-20T16:30
+    end: 2025-03-20T16:45
+    location: "Djurönäset, DDLS Research School retreat"
+    people:
+      - "Ineke Luijten"
+    content: "content/citizen-science/overview.qmd"

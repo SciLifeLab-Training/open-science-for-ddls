@@ -1,0 +1,52 @@
+---
+title: "4. Open Science in researcher evaluation"
+order: 4
+---
+
+<br>
+  
+---   
+  
+## About  
+   
+**Upon completion of this module, students will be able to:**   
+- Identify up-and-coming researcher evaluation criteria and demonstrate an understanding of which
+research outputs can be published and credited
+  
+---   
+  
+
+## Materials  
+  
+<!--   
+**Lecture videos**
+
+<iframe src="https://drive.google.com/file/d/10efsWi_hmApwZ9j79fmFt4JRxEogQ4y3/preview" width="640" height="480" allow="autoplay"></iframe>
+
+[The full transcript can be downloaded here](https://drive.google.com/file/d/1gBhJ3rPYa0pFCa67XO4rGs7DfmDzTF1T/view).
+-->
+
+**Lecture slides**  
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTSiOxwwLZVqFtXMhZfhhSfQtvQjuaQ6cpS5F-BINFxcpShEgtLu2lCStWrtMvKFg/embed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420"></iframe>
+  
+<!--  
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRf4zc2DCIkOurT7irUYECG-ChFnUKlUb7olx9ZPApz_KAMwJN-bDRbMf6HMLsATbWaD4K3zjMQ4KI9/embed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420"></iframe>
+--> 
+
+<!--   
+<a class="inline_disabled" href="https://docs.google.com/presentation/d/e/2PACX-1vRf4zc2DCIkOurT7irUYECG-ChFnUKlUb7olx9ZPApz_KAMwJN-bDRbMf6HMLsATbWaD4K3zjMQ4KI9/expoprt/pdf" target="_blank" rel="noopener">Introduction: Download PDF</a>
+-->
+
+
+## Contributors
+
+- Joanna Sendecka <a href="https://orcid.org/0009-0002-6665-2856" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a>
+
+
+## Reuse  
+
+All materials from this session are available for re-use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="orcid"><img src="../../img/CCBY4.0.png" alt="" height="20"/></a>
+
+Please cite material as:  
+
+>Joanna Sendecka (2025) *Open Science in the Swedish context, 1hp - Session 4: Open Science in researcher evaluation*. Retrieved from https://scilifelab-training.github.io/open-science-for-ddls/2503/content/workshop/researcher-evaluation.html

@@ -1,0 +1,94 @@
+course:
+
+  # Training information for the March 2025 instance (DDLS Research School retreat).
+  # See the template's README for what each field does.
+
+  title: "Open Science for DDLS researchers"
+  subtitle: "Applying Swedish Open Science standards in data-driven life science research."
+  description: >
+    This 1 hp course is designed to teach Data-Driven Life Science (DDLS)
+    research school scientists how to apply Swedish Open Science standards in
+    their daily research. The course covers key stages of the research
+    lifecycle, from planning a research project, to sharing results, to science
+    communication and researcher evaluation. Through interactive lectures, guest
+    speakers, and practical assignments, participants explore pre-registration,
+    Open Access publishing, up-and-coming researcher evaluation criteria, and
+    citizen science. The course combines self-study modules before and after an
+    in-person workshop at the annual DDLS Research School retreat.
+
+  credits:
+    value: 1
+    unit: "hp"
+    note: "Suggested number of credits. Formal approval of credits is decided by the participant's home university."
+
+  start_date: "2025-02-17"
+  end_date: "2025-04-15"
+
+  duration: "Self-study (17 Feb – 20 Mar), a one-day workshop (20 Mar) and self-study (20 Mar – 15 Apr)"
+  mode: "In-person"
+  instruction:
+    - "Self-study modules (about 1 h reading and 1 h reflection questions on Good Research Practice; 3 h on citizen science and science communication)"
+    - "Pre-workshop assignments"
+    - "An 8-hour in-person workshop with interactive lectures and group assignments"
+
+  location: "Djurönäset (DDLS Research School annual retreat)"
+  language: "English"
+
+  target_audience: >
+    Researchers in the SciLifeLab Data-Driven Life Science (DDLS) programme,
+    in particular the DDLS Research School.
+  expertise_level: "Beginner"
+
+  prerequisites:
+    technical:
+      - "Basic computer knowledge"
+      - "Participants need to bring a laptop"
+
+  learning_outcomes:
+    - "Demonstrate an understanding of ethical principles and legal frameworks governing research in Sweden"
+    - "Explain what Open Science is, and discuss the benefits and challenges that come with its implementation, specifically in the Swedish context"
+    - "Define what a registered report is, explain the steps involved in publishing one, and describe its benefits"
+    - "Distinguish the different types of Open Access publishing options and debate their benefits and limitations"
+    - "Identify up-and-coming researcher evaluation criteria and demonstrate an understanding of which research outputs can be published and credited"
+    - "Explain the key principles of Citizen Science and describe how researchers can effectively engage the public in scientific projects"
+    - "Write a popular scientific summary of a citizen science project"
+
+  keywords:
+    - "Open Science"
+    - "Open Access"
+    - "Good research practice"
+    - "Researcher evaluation"
+    - "Citizen science"
+    - "Science communication"
+    - "Data-driven life science"
+
+  examination:
+    description: >
+      Active participation in all sessions and group assignments, and a written popular scientific communication about a citizen science project of interest.
+
+  organizers:
+    - "SciLifeLab Training Hub"
+
+  content_providers:
+    - "SciLifeLab Training Hub"
+
+  contact:
+    email: "ineke.luijten@scilifelab.se"
+
+  reuse:
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    licence_id: ""
+
+    # Use the same subjects on main and on every release-YYMM branch.
+    subjects:
+      - name: "Data management"
+        url: "http://edamontology.org/topic_3071"
+
+    doi: ""
+    version_doi: ""
+    release_date: ""
+    version: ""
+    website_url: ""
+    zenodo_communities: []
+    preferred_citation: ""

@@ -1,0 +1,49 @@
+---
+title: "Good Research Practice: overview"
+order: 1
+---
+
+<br>
+  
+--- 
+
+### **About**  
+This module is primarily based on [Good Research Practice](https://www.vr.se/uppdrag/etik/god-forskningssed---ny-utgava.html) ('God forskningssed', VR, 2024) and the [European Code of Conduct for Research Integrity](https://allea.org/wp-content/uploads/2023/06/European-Code-of-Conduct-Revised-Edition-2023.pdf) (ALLEA, 2023). The information provided in this module is not exhaustive, but rather meant as an introduction to the topic. **Students are encouraged to further examine references to relevant laws and documents**. 
+
+**Upon completion of this module, students will be able to:**   
+- Demonstrate an understanding of ethical principles and legal frameworks governing research in Sweden  
+- Execute every facet of an academic project according to Good Research Practice     
+**Mode of study:** self-paced 
+   
+---   
+  
+### **Assignment**      
+**Please work through chapters 1-7 and answer the reflection questions in the [Google form](https://forms.gle/yt1JWgwG3HuRU6KM7)**
+
+Chapter overview:   
+[1. Introduction to Good Research Practice](../good-research-practice/introduction.qmd)  
+[2. GRP in acquiring funding](../good-research-practice/acquiring-funding.qmd)  
+[3. GRP in experimental research](../good-research-practice/experimental-research.qmd)  
+[4. GRP in (inter)national collaboration](../good-research-practice/collaboration.qmd)  
+[5. GRP in publishing and reviewing](../good-research-practice/publishing-and-reviewing.qmd)  
+[6. Scientific misconduct](../good-research-practice/scientific-misconduct.qmd)  
+[7. GRP and Open Science](../good-research-practice/grp-and-open-science.qmd)  
+[8. References](../good-research-practice/references.qmd) 
+
+  
+<span style="color: #A7C947;">**Total reading time: ~ 1h  <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> Total reflection question time: ~ 1h ** </span>
+
+---  
+
+
+---  
+
+### **Module creation** 
+This educational module was created by compiling content from the sources referenced throughout. The compiled material was summarized with the assistance of ChatGPT (OpenAI, 2025), to distill key insights. Following this, the summary was reviewed and rewritten, and subsequently refined by three independent reviewers.
+
+**Creator**   
+- Ineke Luijten <a href="https://orcid.org/0000-0001-5768-275X" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a> <a href="https://www.linkedin.com/in/inekeluijten/?originalSubdomain=se" rel="LinkedIn"><img src="../../img/Linkedin.png" alt="" width="20" height="20"/></a> <a href="https://github.com/InekeL" rel="GitHub"><img src="../../img/Github.png" alt="" width="20" height="20"/></a>  
+**Contributors**  
+- Kristen Schroeder <a href="https://orcid.org/0000-0002-6271-4530" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a> <a href="https://www.linkedin.com/in/kristen-schroeder-7b418470/" rel="LinkedIn"><img src="../../img/Linkedin.png" alt="" width="20" height="20"/></a> <a href="https://github.com/kristen-schroeder" rel="GitHub"><img src="../../img/Github.png" alt="" width="20" height="20"/></a>  
+- Yvonne Kallberg <a href="https://orcid.org/0000-0002-3977-9600" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a> <a href="https://www.https://www.linkedin.com/in/yvonne-kallberg-53969417/" rel="LinkedIn"><img src="../../img/Linkedin.png" alt="" width="20" height="20"/></a> <a href="https://github.com/yvonnekallberg" rel="GitHub"><img src="../../img/Github.png" alt="" width="20" height="20"/></a>  
+- Markus Englund <a href="https://orcid.org/0000-0003-1688-7112" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a> <a href="https://www.linkedin.com/in/markusenglund/" rel="LinkedIn"><img src="../../img/Linkedin.png" alt="" width="20" height="20"/></a> <a href="https://github.com/jmenglund" rel="GitHub"><img src="../../img/Github.png" alt="" width="20" height="20"/></a>  

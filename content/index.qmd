@@ -1,0 +1,23 @@
+---
+title: "Course content"
+---
+
+The course has three parts: self-study before the workshop, an in-person
+workshop at the DDLS Research School retreat, and self-study after the
+workshop.
+
+**Before the workshop (17 February – 20 March 2025)**
+
+- [**Good Research Practice:**](good-research-practice/overview.qmd) a self-study module in eight chapters, with reflection questions (about 2 hours).
+- [**Pre-course assignments:**](pre-course/pre-course-assignments.qmd) preparation for modules 1 and 3 of the workshop.
+
+**In-person workshop (20 March 2025)**
+
+- [**1. Open Science in Sweden**](workshop/open-science-in-sweden.qmd)
+- [**2. Open Science in project planning & design**](workshop/planning-and-design.qmd)
+- [**3. Open Science in project sharing & publishing**](workshop/sharing-and-publishing.qmd)
+- [**4. Open Science in researcher evaluation**](workshop/researcher-evaluation.qmd)
+
+**After the workshop (20 March – 15 April 2025)**
+
+- [**Citizen science & science communication:**](citizen-science/overview.qmd) a self-study module and a writing assignment (about 3 hours).

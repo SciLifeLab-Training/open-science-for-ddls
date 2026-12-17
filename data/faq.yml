@@ -1,0 +1,21 @@
+faq:
+
+  intro: >
+    Answers to common questions about the course.
+
+  questions:
+
+    - question: "How do I get a course certificate?"
+      answer: >
+        Complete all assignments, attend the in-person workshop, and then email
+        ineke.luijten@scilifelab.se to receive your certificate of attendance.
+
+    - question: "How many credits is the course worth?"
+      answer: >
+        The suggested number of credits is 1 hp. Formal approval of credits is
+        decided by your home university.
+
+    - question: "How can I give feedback on the course?"
+      answer: >
+        Help us improve the course and the materials we deliver by leaving
+        anonymous feedback in the course feedback form: https://docs.google.com/forms/d/e/1FAIpQLSezBb_5CpzEz7lDENh2UYbqCwujQclEdNjIkHHspMv1TY7xeQ/viewform?usp=header

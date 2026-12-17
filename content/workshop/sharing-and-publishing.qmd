@@ -1,0 +1,57 @@
+---
+title: "3. Open Science in project sharing & publishing"
+order: 3
+---
+
+<br>
+  
+---   
+  
+## About  
+   
+**Upon completion of this module, students will be able to:**   
+- Evaluate different types of Open Access publishing options
+
+**Mode of study:** in-person workshop   
+  
+---   
+  
+
+## Materials  
+- The shared document for discussion answers can be [found here!](https://docs.google.com/document/d/1nrptOVSMN6PFt3r4y8ULM3rkx8vvaHnWvway4xP_Ydo/edit?usp=sharing)
+
+**Lecture slides**  
+<iframe src="https://docs.google.com/presentation/d/1Sc4ZgL_uJPa_BfawuC-vMyhrDgU-OxOT/embed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420"></iframe>
+
+<!--   
+**Lecture videos**
+
+<iframe src="https://drive.google.com/file/d/10efsWi_hmApwZ9j79fmFt4JRxEogQ4y3/preview" width="640" height="480" allow="autoplay"></iframe>
+
+[The full transcript can be downloaded here](https://drive.google.com/file/d/1gBhJ3rPYa0pFCa67XO4rGs7DfmDzTF1T/view).
+-->
+#### Further reading:
+1. Navigating the Research Data Landscape: Publication Practices at a Swedish University. Maria Almbro & Lisa Olsson. The Research Data Management Team, Stockholm University. Recorded lecture [available on YouTube](https://www.youtube.com/watch?v=VJ5AzujeN_I)
+
+2. Forskning och innovation för framtid, nyfikenhet och nytta. Prop. 2024/25:60. Accessed from [https://www.regeringen.se/rattsliga-dokument/proposition/2024/12/prop.-20242560](https://www.regeringen.se/rattsliga-dokument/proposition/2024/12/prop.-20242560)
+
+3. Open Peer Review case study: Rosie Berners-Lee, Eamonn Gilmore, Francisco Berkemeier, Michael A. Boemo. Regulation of replication timing in Saccharomyces cerevisiae. bioRxiv 2024.10.11.617780; doi: [https://doi.org/10.1101/2024.10.11.617780](https://doi.org/10.1101/2024.10.11.617780)
+
+4. Open Peer Review case study: Roager L, Kempen PJ, Bentzon-Tilia M, Sonnenschein EC, Gram L. 2024. Impact of host species on assembly, composition, and functional profiles of phycosphere microbiomes. mSystems9:e00583-24. [https://doi.org/10.1128/msystems.00583-24](https://doi.org/10.1128/msystems.00583-24)
+
+
+
+
+## Contributors
+
+- Kristen Schroeder <a href="https://orcid.org/0000-0002-6271-4530" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a>
+
+
+
+## Reuse  
+
+All materials from this session are available for re-use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="orcid"><img src="../../img/CCBY4.0.png" alt="" height="20"/></a>
+
+Please cite material as:  
+
+>Kristen Schroeder (2025) *Open Science in the Swedish context, 1hp - Session 3: Open Science in project sharing and publishing*. Retrieved from https://scilifelab-training.github.io/open-science-for-ddls/2503/content/workshop/sharing-and-publishing.html

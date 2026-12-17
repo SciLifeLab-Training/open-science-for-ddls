@@ -1,0 +1,67 @@
+---
+title: "2. Open Science in project planning & design"
+order: 2
+---
+
+<br>
+  
+---   
+  
+## About  
+   
+**Upon completion of this module, students will be able to:**   
+- Define what a registered report is, explain the steps involved in publishing one, and describe its benefits  
+**Mode of study:** in-person workshop   
+  
+---   
+  
+
+## Materials 
+  
+<!--   
+**Lecture videos**
+
+<iframe src="https://drive.google.com/file/d/10efsWi_hmApwZ9j79fmFt4JRxEogQ4y3/preview" width="640" height="480" allow="autoplay"></iframe>
+
+[The full transcript can be downloaded here](https://drive.google.com/file/d/1gBhJ3rPYa0pFCa67XO4rGs7DfmDzTF1T/view).
+-->
+
+**Lecture slides**  
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRf4zc2DCIkOurT7irUYECG-ChFnUKlUb7olx9ZPApz_KAMwJN-bDRbMf6HMLsATbWaD4K3zjMQ4KI9/embed?start=false&loop=false&delayms=3000" frameborder="0" width="700" height="420"></iframe>
+  
+**Assignment - Preregistration**  
+  
+- Go to [https://aspredicted.org/](https://aspredicted.org)
+- Select the ‘Just trying it out’ box and click ‘Create’   
+- Enter your email address  
+- Open the login link you received by email  
+- In the ‘Main’ menu, click ‘create a new preregistration’    
+- Make sure the self-destruct box is selected!  
+- Fill out the preregistration form for your next, upcoming experiment  
+- When you’re all done, click ‘preview’  
+- Double-check your answers and approve! (the study will be deleted after 24h)  
+You’ve now preregistered your study!  
+
+  <!--   
+<a class="inline_disabled" href="https://docs.google.com/presentation/d/e/2PACX-1vRf4zc2DCIkOurT7irUYECG-ChFnUKlUb7olx9ZPApz_KAMwJN-bDRbMf6HMLsATbWaD4K3zjMQ4KI9/expoprt/pdf" target="_blank" rel="noopener">Introduction: Download PDF</a>
+-->
+
+
+## Contributors
+
+- Ineke Luijten <a href="https://orcid.org/0000-0001-5768-275X" rel="orcid"><img src="../../img/ORCID_Logomark.png" alt="" width="20" height="20"/></a>
+
+
+
+## Reuse  
+
+All materials from this session are available for re-use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="orcid"><img src="../../img/CCBY4.0.png" alt="" height="20"/></a>
+
+Please cite material as:  
+
+>Ineke Luijten (2025) *Open Science in the Swedish context, 1hp - Session 2: Open Science in project planning and design*. Retrieved from https://scilifelab-training.github.io/open-science-for-ddls/2503/content/workshop/planning-and-design.html  
+
+
+  
+ 

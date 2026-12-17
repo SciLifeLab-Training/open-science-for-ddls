@@ -1,0 +1,89 @@
+team:
+
+  intro: >
+    The course is developed and taught by the SciLifeLab Training Hub, with contributions from the SciLifeLab Data Centre and NBIS.
+
+  members:
+
+    - given_names: "Ineke"
+      family_names: "Luijten"
+      roles:
+        - Training lead
+      job_title: "Scientific Training Officer"
+      affiliation: "SciLifeLab Training Hub"
+      email: "ineke.luijten@scilifelab.se"
+      course_contact: true
+      bio: >
+        Ineke develops and delivers cross-disciplinary training modules on Open Science and FAIR principles. She is a member of the Open Science community and a strong advocate for Open Science and FAIR.
+      orcid: "https://orcid.org/0000-0001-5768-275X"
+      linkedin: "https://www.linkedin.com/in/inekeluijten/?originalSubdomain=se"
+      github: "https://github.com/InekeL"
+      website: ""
+      image: "img/photos/InekeLuijten.png"
+      citation_author: true
+
+    - given_names: "Kristen"
+      family_names: "Schroeder"
+      roles:
+        - Instructor
+      job_title: "Scientific Training Officer"
+      affiliation: "SciLifeLab Training Hub"
+      email: "kristen.schroeder@scilifelab.se"
+      course_contact: false
+      bio: >
+        A career microbiologist and science communication explorer, Kristen connects people with skills, experiences, and stories about research. Because science should be open to everyone who has an interest in it!
+      orcid: "https://orcid.org/0000-0002-6271-4530"
+      linkedin: "https://www.linkedin.com/in/kristen-schroeder-7b418470/"
+      github: "https://github.com/kristen-schroeder"
+      website: ""
+      image: "img/photos/KristenSchroeder.jpeg"
+      citation_author: true
+
+    - given_names: "Joanna"
+      family_names: "Sendecka"
+      roles:
+        - Instructor
+      job_title: "Data Steward"
+      affiliation: "SciLifeLab Data Centre"
+      email: "joanna.sendecka@scilifelab.se"
+      course_contact: false
+      bio: >
+        Joanna is a former researcher who now works across research communities, promoting and providing expertise in Research Data Management and Open Science practices. She is also an active member of the CoARA working group at Uppsala University and national leve
+      orcid: "https://orcid.org/0009-0002-6665-2856"
+      linkedin: "https://www.linkedin.com/in/joanna-sendecka-0a19ab8b/"
+      github: ""
+      website: ""
+      image: "img/photos/JoannaSendecka.jpeg"
+      citation_author: true
+
+    - given_names: "Yvonne"
+      family_names: "Kallberg"
+      roles:
+        - Contributor
+      job_title: ""
+      affiliation: "SciLifeLab Data Centre"
+      email: ""
+      course_contact: false
+      bio: ""
+      orcid: "https://orcid.org/0000-0002-3977-9600"
+      linkedin: ""
+      github: ""
+      website: ""
+      image: ""
+      citation_author: false
+
+    - given_names: "Markus"
+      family_names: "Englund"
+      roles:
+        - Contributor
+      job_title: ""
+      affiliation: "NBIS"
+      email: ""
+      course_contact: false
+      bio: ""
+      orcid: "https://orcid.org/0000-0003-1688-7112"
+      linkedin: ""
+      github: ""
+      website: ""
+      image: ""
+      citation_author: false

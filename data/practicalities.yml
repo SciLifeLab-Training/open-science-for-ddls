@@ -1,0 +1,29 @@
+practicalities:
+
+  intro: >
+    The in-person workshop is part of the annual DDLS Research School retreat.
+    Practical details about travel, accommodation and food are shared by the
+    retreat organisers.
+
+  venue:
+    name: "Djurönäset, at the annual DDLS Research School retreat"
+    address: ""
+    room: ""
+    instructions: ""
+    map_url: ""
+
+  additional:
+    - title: "About the retreat"
+      content: >
+        More information about the DDLS Research School annual meeting:
+        https://www.scilifelab.se/event/ddls-research-school-annual-meeting/
+
+    - title: "What to bring"
+      content: >
+        Participants need to bring a laptop.
+
+    - title: "Participation"
+      content: >
+        This course is highly interactive, so it is important that you, as a
+        participant, actively contribute to all sessions and elements of the
+        course.
