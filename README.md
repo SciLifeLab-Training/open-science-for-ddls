@@ -1,5 +1,5 @@
 <!-- generated:header -->
-# Open Science for DDLS researchers
+# Open Science in the Swedish Context for DDLS researchers
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -85,7 +85,7 @@ materials of a training instance.
 
 If you use these materials, please cite them as:
 
-> Luijten, I.; Schroeder, K.; Sendecka, J. Open Science for DDLS researchers. https://scilifelab-training.github.io/open-science-for-ddls/
+> Luijten, I.; Schroeder, K.; Sendecka, J. Open Science in the Swedish Context for DDLS researchers. https://scilifelab-training.github.io/open-science-for-ddls/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

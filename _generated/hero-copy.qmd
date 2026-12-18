@@ -1,5 +1,5 @@
 :::{.hero__title}
-Open Science for DDLS researchers
+Open Science in the Swedish Context for DDLS researchers
 :::
 
 :::{.hero__subtitle}
