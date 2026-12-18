@@ -1,5 +1,5 @@
 <!-- generated:header -->
-# Open Science for DDLS researchers
+# Open Science in the Swedish context for DDLS researchers
 
 [![Licence](https://img.shields.io/badge/licence-CC_BY_4.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -20,8 +20,8 @@ given) and is published as its own website.
 ## Training information
 
 - **Website:** <https://scilifelab-training.github.io/open-science-for-ddls/2703/>
-- **Dates:** 2027-02-18 – 2027-04-18
-- **Duration:** Self-study (18 Feb – 17 Mar), a one-day workshop (18 Mar) and self-study (19 Mar – 18 Apr)
+- **Dates:** 2027-02-15 – 2027-04-16
+- **Duration:** Self-study (15 Feb – 17 Mar), a one-day workshop (18 Mar) and self-study (19 Mar – 16 Apr)
 - **Mode:** In-person
 - **Location:** Ystad Saltsjöbad
 - **Target audience:** First-year PhD students in the SciLifeLab Data-Driven Life Science (DDLS) Research School. No prior experience of Open Science is needed.
@@ -95,7 +95,7 @@ report a problem or suggest a change.
 
 If you use these materials, please cite them as:
 
-> Luijten, I.; Sendecka, J.; Jaworski, J. Open Science for DDLS researchers. Version 2703. https://scilifelab-training.github.io/open-science-for-ddls/2703/
+> Luijten, I.; Sendecka, J.; Jaworski, J. Open Science in the Swedish context for DDLS researchers. Version 2703. https://scilifelab-training.github.io/open-science-for-ddls/2703/
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 <!-- /generated:citation -->

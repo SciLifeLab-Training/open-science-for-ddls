@@ -4,7 +4,7 @@ course:
   # annual meeting, Ystad Saltsjöbad). See the template's README for what
   # each field does.
 
-  title: "Open Science for DDLS researchers"
+  title: "Open Science in the Swedish context for DDLS researchers"
   subtitle: "Practical Open Science for data-driven life science, from project plan to publication and beyond."
   description: >
     Sweden is increasingly moving towards Open Science, with national guidelines that shape how research is planned, shared and assessed. This 1 hp course
@@ -23,10 +23,10 @@ course:
     unit: "hp"
     note: "Suggested number of credits. Formal approval of credits is decided by the participant's home university."
 
-  start_date: "2027-02-18"
-  end_date: "2027-04-18"
+  start_date: "2027-02-15"
+  end_date: "2027-04-16"
 
-  duration: "Self-study (18 Feb – 17 Mar), a one-day workshop (18 Mar) and self-study (19 Mar – 18 Apr)"
+  duration: "Self-study (15 Feb – 17 Mar), a one-day workshop (18 Mar) and self-study (19 Mar – 16 Apr)"
   mode: "In-person"
   instruction:
     - "Self-study assignments before and after the workshop"
